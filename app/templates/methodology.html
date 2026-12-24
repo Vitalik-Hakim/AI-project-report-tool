@@ -8,7 +8,7 @@
   <div>
     <h1 class="text-3xl font-extrabold text-ink tracking-tight">Methodology and System Architecture</h1>
     <p class="text-ink-soft text-sm mt-2 leading-relaxed">
-      Detailed technical description of our 5-layer hybrid analysis engine — combining 6 classical deterministic financial screening modules, an independently trained supervised ML distress classifier, a composite confidence comparison layer, and a strictly constrained LLM narrative synthesis.
+      Detailed technical description of our hybrid analysis engine — combining 6 classical deterministic financial screening modules, an independently trained supervised ML distress classifier, {% if ai_enabled %}a composite confidence comparison layer, and a strictly constrained LLM narrative synthesis{% else %}and a composite confidence comparison layer{% endif %}.
     </p>
   </div>
 
@@ -172,12 +172,14 @@
       <p><strong>Divergence Condition:</strong> If the gap exceeds 15 points, the system highlights the category driver (leverage, cash conversion, or margin decay) with <em>strictly neutral framing</em> &mdash; highlighting divergence as an area for deeper diligence, without assuming either model is right or wrong.</p>
     </div>
     
+    {% if ai_enabled %}
     <div class="mt-4 border-t border-border pt-4">
       <p class="text-xs eyebrow mb-2">Mistral AI Synthesis Brief</p>
       <p class="text-sm text-ink-soft leading-relaxed">
-        The final text summary is compiled using <strong>Mistral Large</strong> under strict prompt constraints: no metric recalculation, no hallucinated external facts, and strictly neutral divergence framing.
+        The final text summary is compiled using <strong>{{ ai_model }}</strong> under strict prompt constraints: no metric recalculation, no hallucinated external facts, and strictly neutral divergence framing.
       </p>
     </div>
+    {% endif %}
   </section>
 </div>
 {% endblock %}

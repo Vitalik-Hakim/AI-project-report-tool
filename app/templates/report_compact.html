@@ -30,7 +30,7 @@
       <span class="eyebrow text-xxs">Rule-Based Summary</span>
       <p class="text-xs text-ink-soft mt-1 leading-relaxed">
         {% for m in company.rule_based.metrics %}
-          {{ m.name.split(' ')[0] }}: {{ m.result.split(' ')[0] }}{% if not loop.last %} &middot; {% endif %}
+          {% set label = m.name.split(' ')[0] %}{% set words = m.result.split(' ') %}{{ label }}: {{ words[1] if words[0] == label else words[0] }}{% if not loop.last %} &middot; {% endif %}
         {% endfor %}
       </p>
       <p class="text-ink text-sm font-semibold mt-2">{{ company.rule_based.composite_confidence }}% &mdash; {{ company.rule_based.confidence_label }}</p>
@@ -42,6 +42,7 @@
     </div>
   </div>
 
+  {% if company.llm_report_paragraphs or company.risk_factors %}
   <div class="grid grid-cols-2 gap-3 mb-3">
     <div class="rounded-lg bg-panel-2 border border-border p-4">
       <span class="eyebrow text-xxs">Valuation Multiples</span>
@@ -73,5 +74,6 @@
       <p class="text-xs text-ink-soft mt-1 leading-relaxed">{{ company.conclusion }}</p>
     {% endif %}
   </div>
+  {% endif %}
 </div>
 {% endblock %}

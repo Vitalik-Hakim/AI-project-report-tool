@@ -298,6 +298,11 @@ def get_company_data(ticker):
                 row[feature] = np.nan
 
 
+        # Yahoo no longer supplies EBITDA, so use EBIT + depreciation and
+        # amortization, which is how the training data defines it
+        if pd.isna(row["X4"]):
+            row["X4"] = row["X12"] + row["X3"]
+
         row["X8"] = get_historical_market_cap(
             stock,
             date

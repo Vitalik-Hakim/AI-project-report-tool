@@ -1,14 +1,14 @@
 {% macro score_table(rule_based, show_header=True) %}
 <div>
   {% if show_header %}
-  <div class="grid grid-cols-[1fr,auto] gap-4 pb-2 mb-1">
+  <div class="grid grid-cols-[1fr_auto] gap-4 pb-2 mb-1">
     <span class="eyebrow">Metric</span>
     <span class="eyebrow">Result</span>
   </div>
   {% endif %}
   <div class="divide-y divide-border">
     {% for m in rule_based.metrics %}
-    <div class="grid grid-cols-[1fr,auto,auto] items-center gap-4 py-2.5">
+    <div class="grid grid-cols-[1fr_auto_auto] items-center gap-4 py-2.5">
       <span class="text-sm text-ink">{{ m.name }}</span>
       <span class="text-sm text-ink-soft text-right">{{ m.result }}</span>
       <span class="status-dot

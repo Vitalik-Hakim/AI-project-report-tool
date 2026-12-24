@@ -1,203 +1,15 @@
 {
   "companies": [
     {
-      "id": "mrdn",
-      "name": "Meridian Foods Corp",
-      "ticker": "MRDN",
-      "sector": "Packaged Foods",
-      "fiscal_year": "FY2025",
-      "generated_at": "Jul 31, 2026",
-      "business_overview": "Meridian operates in packaged consumer foods, generating revenue primarily through branded retail distribution. Headquartered in the US, reports under GAAP.",
-      "rule_based": {
-        "composite_confidence": 86,
-        "confidence_label": "High",
-        "metrics": [
-          {
-            "name": "DuPont Breakdown",
-            "result": "ROE 18.2% \u2014 margin-driven",
-            "flag": "good"
-          },
-          {
-            "name": "Piotroski F-Score",
-            "result": "7 / 9",
-            "flag": "good"
-          },
-          {
-            "name": "Altman Z-Score",
-            "result": "3.4 \u2014 Safe zone",
-            "flag": "good"
-          },
-          {
-            "name": "ROIC vs. WACC",
-            "result": "14.1% vs. 8.7% \u2014 value-creating",
-            "flag": "good"
-          },
-          {
-            "name": "Cash Conversion Ratio",
-            "result": "0.92",
-            "flag": "good"
-          }
-        ]
-      },
-      "trained_model": {
-        "distress_probability": 11,
-        "model_confidence": 89,
-        "confidence_label": "High"
-      },
-      "agreement": {
-        "status": "agreement",
-        "gap_points": 3,
-        "explanation": "Rule-based (86%) and trained model (89%) confidence independently converge on a low-risk read. This reinforces the conclusion rather than requiring further investigation.",
-        "next_step": null
-      },
-      "valuation_standing": "EV/EBITDA of 11.2x sits in the top quartile of its peer cluster, suggesting the market already prices in strong fundamentals.",
-      "risk_factors": [
-        "Elevated customer concentration in top retail account",
-        "Input-cost exposure to a single commodity category"
-      ],
-      "conclusion": "Meridian presents a financially sound profile with strong, cash-backed profitability and manageable leverage. Both assessments independently support a high-confidence, low-distress standing \u2014 diligence should focus on customer concentration, not balance-sheet risk."
-    },
-    {
-      "id": "vig",
-      "name": "Vantage Industrial Group",
-      "ticker": "VIG",
-      "sector": "Industrial Machinery",
-      "fiscal_year": "FY2025",
-      "generated_at": "Jul 31, 2026",
-      "business_overview": "Manufactures precision components for industrial equipment OEMs, reporting under GAAP.",
-      "rule_based": {
-        "composite_confidence": 81,
-        "confidence_label": "High",
-        "metrics": [
-          {
-            "name": "Piotroski F-Score",
-            "result": "5 / 9",
-            "flag": "neutral"
-          },
-          {
-            "name": "Altman Z-Score",
-            "result": "2.1 \u2014 Grey",
-            "flag": "warn"
-          }
-        ]
-      },
-      "trained_model": {
-        "distress_probability": 38,
-        "model_confidence": 47,
-        "confidence_label": "Medium-Low"
-      },
-      "agreement": {
-        "status": "divergence",
-        "gap_points": 34,
-        "explanation": "Divergence driven by elevated Debt/EBITDA interacting with declining asset turnover \u2014 a nonlinear pattern the classical Z-Score weights less heavily than the trained model.",
-        "next_step": "Review leverage trend and refinancing schedule before relying on the rule-based score alone."
-      },
-      "valuation_standing": "EV/EBITDA of 7.4x sits below its peer median, consistent with the market pricing in elevated leverage risk.",
-      "risk_factors": [
-        "Rising Debt/EBITDA against a declining asset turnover trend",
-        "Refinancing schedule concentrated within the next 18 months"
-      ],
-      "conclusion": "The two methods disagree meaningfully on distress risk. Analyst review is recommended before this standing is relied on for diligence."
-    },
-    {
-      "id": "crsr",
-      "name": "Corsair Logistics",
-      "ticker": "CRSR",
-      "sector": "Freight & Logistics",
-      "fiscal_year": "FY2025",
-      "generated_at": "Jul 31, 2026",
-      "business_overview": "Provides third-party freight brokerage and warehousing across North America, reporting under GAAP.",
-      "rule_based": {
-        "composite_confidence": 74,
-        "confidence_label": "Med-High",
-        "metrics": [
-          {
-            "name": "Piotroski F-Score",
-            "result": "6 / 9",
-            "flag": "good"
-          },
-          {
-            "name": "Altman Z-Score",
-            "result": "2.9 \u2014 Grey-Safe",
-            "flag": "neutral"
-          },
-          {
-            "name": "Cash Conversion Ratio",
-            "result": "1.05",
-            "flag": "good"
-          }
-        ]
-      },
-      "trained_model": {
-        "distress_probability": 19,
-        "model_confidence": 71,
-        "confidence_label": "Med-High"
-      },
-      "agreement": {
-        "status": "agreement",
-        "gap_points": 3,
-        "explanation": "Rule-based (74%) and trained model (71%) confidence independently converge on a moderate-low risk read.",
-        "next_step": null
-      },
-      "valuation_standing": "EV/EBITDA of 8.1x is in line with the freight-brokerage peer median.",
-      "risk_factors": [
-        "Exposure to freight rate cyclicality",
-        "Thin margins typical of the brokerage model"
-      ],
-      "conclusion": "Corsair's standing is consistent across both methods \u2014 moderate risk, no immediate red flags."
-    },
-    {
-      "id": "hldm",
-      "name": "Halden Materials",
-      "ticker": "HLDM",
-      "sector": "Building Materials",
-      "fiscal_year": "FY2025",
-      "generated_at": "Jul 31, 2026",
-      "business_overview": "Produces aggregate and cement products for regional construction markets, reporting under GAAP.",
-      "rule_based": {
-        "composite_confidence": 63,
-        "confidence_label": "Medium",
-        "metrics": [
-          {
-            "name": "Piotroski F-Score",
-            "result": "4 / 9",
-            "flag": "warn"
-          },
-          {
-            "name": "Altman Z-Score",
-            "result": "1.8 \u2014 Grey",
-            "flag": "warn"
-          }
-        ]
-      },
-      "trained_model": {
-        "distress_probability": 41,
-        "model_confidence": 58,
-        "confidence_label": "Medium"
-      },
-      "agreement": {
-        "status": "divergence",
-        "gap_points": 5,
-        "explanation": "Both methods land in a similar medium-confidence band, but disagree slightly on the primary driver of risk.",
-        "next_step": "Confirm recent capex financing terms before finalizing the standing."
-      },
-      "valuation_standing": "EV/EBITDA of 6.0x trails peers, reflecting exposure to regional construction demand.",
-      "risk_factors": [
-        "Cyclical exposure to regional construction spend",
-        "Recent debt-financed capex increasing leverage"
-      ],
-      "conclusion": "Halden's standing is uncertain enough that both signals warrant a closer analyst pass before diligence proceeds."
-    },
-    {
       "id": "aapl",
       "name": "Apple Inc.",
       "ticker": "AAPL",
       "sector": "Technology",
-      "fiscal_year": "FY2025",
-      "generated_at": "Aug 17, 2026",
-      "business_overview": "Apple Inc. designs, manufactures, and markets smartphones, personal computers, tablets, wearables, and accessories worldwide. The company offers iPhone, a line of smartphones; Mac, a line of personal computers; iPad, a line of multi-purpose tablets; and wearables, home, and accessories comprising AirPods, Apple Vision Pro, Apple TV, Apple Watch, Beats products, and HomePod, as well as Apple branded and third-party accessories. It also provides AppleCare support and cloud services; and operates various platforms, including the App Store that allows customers to discover and download applications and digital content, such as books, music, video, games, and podcasts, as well as advertising services include third-party licensing arrangements and its own advertising platforms. In addition, the company offers various subscription-based services, such as Apple Arcade, a game subscription service; Apple Fitness+, a personalized fitness service; Apple Music, which offers users a curated listening experience with on-demand radio stations; Apple News+, a subscription news and magazine service; Apple TV, which offers original content and live sports; Apple Card, a co-branded credit card; and Apple Pay, a cashless payment service, as well as licenses its intellectual property. The company serves consumers, and small and mid-sized businesses; and the education, enterprise, and government markets. It distributes third-party applications for its products through the App Store. The company also sells its products through its retail and online stores, and direct sales force; and third-party cellular network carriers and resellers. The company was formerly known as Apple Computer, Inc. and changed its name to Apple Inc. in January 2007. Apple Inc. was founded in 1976 and is headquartered in Cupertino, California.",
+      "fiscal_year": "FY2026",
+      "generated_at": "Dec 24, 2026",
+      "business_overview": "Apple Inc. designs, manufactures, and markets smartphones, personal computers, tablets, wearables, and accessories. The company offers iPhone, a line of smartphones; Mac, a line of personal computers; iPad, a line of multi-purpose tablets; and wearables, home, and accessories, including Apple Watch, AirPods, Beats products, Apple Vision Pro, Apple TV 4K, HomePod, and Apple HomeView, as well as Apple branded and third-party accessories. It also provides advertising services comprising third-party licensing arrangements and own advertising platforms; AppleCare and cloud services; and payment services, including Apple Card and Apple Pay. In addition, the company operates App Store that allow customers to discover and download applications and digital content, such as books, music, video, games, and podcasts. Further, it provides digital content through subscription-based services, including Apple Arcade, a game service; Apple Fitness+, a personalized fitness service; Apple Music, which offers users a curated listening experience; Apple News+, a news and magazine service; and Apple TV, which offers original content and live sports. The company sells its products and resells third-party products through its retail and online stores, and direct sales force; its services through its various service platforms; and third-party cellular network carriers and other resellers. It serves consumer, small and mid-sized business, education, enterprise, and government markets. The company operates in North and South America, European countries, India, the Middle East, Africa, China mainland, Hong Kong, Taiwan, Japan, Australia, New Zealand, and rest of Asia. The company was formerly known as Apple Computer, Inc. and changed its name to Apple Inc. in January 2007. Apple Inc. was founded in 1976 and is headquartered in Cupertino, California.",
       "rule_based": {
-        "composite_confidence": 92,
+        "composite_confidence": 98,
         "confidence_label": "High",
         "metrics": [
           {
@@ -212,46 +24,46 @@
           },
           {
             "name": "DuPont ROE",
-            "result": "151.9% (Operational-Driven)",
+            "result": "117.9% (Stable Operating Base)",
             "flag": "good"
           },
           {
             "name": "ROIC vs WACC",
-            "result": "ROIC 80.9% vs WACC 10.1% (Spread +70.7%)",
+            "result": "ROIC 73.6% vs WACC 10.1% (Spread +63.6%)",
             "flag": "good"
           },
           {
             "name": "Cash Quality",
-            "result": "Watch (FCF Conversion 88%)",
-            "flag": "neutral"
+            "result": "Strong (FCF Conversion 103%)",
+            "flag": "good"
           },
           {
             "name": "Beneish M-Score",
-            "result": "-2.38 (Unlikely to be manipulating earnings)",
+            "result": "-2.50 (Unlikely to be manipulating earnings)",
             "flag": "good"
           }
         ]
       },
       "trained_model": {
-        "distress_probability": 4,
-        "model_confidence": 96,
+        "distress_probability": 5,
+        "model_confidence": 95,
         "confidence_label": "High"
       },
       "agreement": {
         "status": "agreement",
-        "gap_points": 4,
-        "explanation": "Rule-based confidence (92%) and trained model confidence (96%) independently converge with a 4-point gap, confirming consistent financial signals.",
+        "gap_points": 3,
+        "explanation": "Rule-based confidence (98%) and trained model confidence (95%) independently converge with a 3-point gap, confirming consistent financial signals.",
         "next_step": "Standard due diligence checklist."
       },
-      "valuation_standing": "ROIC spread (70.73%) and return metrics indicate standing.",
-      "conclusion": "Mistral API key not configured. Generated report unavailable.",
+      "valuation_standing": "ROIC spread (63.57%) and return metrics indicate standing.",
+      "conclusion": "Standing analysis complete.",
       "raw_details": {
         "altman": {
           "ticker": "AAPL",
-          "requested_year": 2025,
+          "requested_year": 2026,
           "year": 2025,
-          "backtracked": 0,
-          "data_note": "Complete data was available for 2025.",
+          "backtracked": 1,
+          "data_note": "Requested year 2026, but complete data was unavailable. Calculation uses 2025.",
           "altman_z_score": 10.239400652036892,
           "altman_classification": "Safe Zone",
           "data": {
@@ -263,154 +75,154 @@
               "4": "AAPL"
             },
             "year": {
-              "0": 2025,
-              "1": 2024,
-              "2": 2023,
-              "3": 2022,
-              "4": 2021
+              "0": 2026,
+              "1": 2025,
+              "2": 2024,
+              "3": 2023,
+              "4": 2022
             },
             "statement_date": {
-              "0": "2025-09-30T00:00:00",
-              "1": "2024-09-30T00:00:00",
-              "2": "2023-09-30T00:00:00",
-              "3": "2022-09-30T00:00:00",
-              "4": "2021-09-30T00:00:00"
+              "0": "2026-09-30T00:00:00",
+              "1": "2025-09-30T00:00:00",
+              "2": "2024-09-30T00:00:00",
+              "3": "2023-09-30T00:00:00",
+              "4": "2022-09-30T00:00:00"
             },
             "Current Assets": {
-              "0": 147957000000.0,
-              "1": 152987000000.0,
-              "2": 143566000000.0,
-              "3": 135405000000.0,
+              "0": 173857000000.0,
+              "1": 147957000000.0,
+              "2": 152987000000.0,
+              "3": 143566000000.0,
               "4": null
             },
             "Cost of Goods Sold": {
-              "0": 220960000000.0,
-              "1": 210352000000.0,
-              "2": 214137000000.0,
-              "3": 223546000000.0,
+              "0": 245232000000.0,
+              "1": 220960000000.0,
+              "2": 210352000000.0,
+              "3": 214137000000.0,
               "4": null
             },
             "Depreciation and Amortization": {
-              "0": 11698000000.0,
-              "1": 11445000000.0,
-              "2": 11519000000.0,
-              "3": 11104000000.0,
+              "0": 13423000000.0,
+              "1": 11698000000.0,
+              "2": 11445000000.0,
+              "3": 11519000000.0,
               "4": null
             },
             "EBITDA": {
-              "0": 144748000000.0,
-              "1": 134661000000.0,
-              "2": 125820000000.0,
-              "3": 130541000000.0,
+              "0": 171486000000.0,
+              "1": 144748000000.0,
+              "2": 134661000000.0,
+              "3": 125820000000.0,
               "4": null
             },
             "Inventory": {
-              "0": 5718000000.0,
-              "1": 7286000000.0,
-              "2": 6331000000.0,
-              "3": 4946000000.0,
+              "0": 14541000000.0,
+              "1": 5718000000.0,
+              "2": 7286000000.0,
+              "3": 6331000000.0,
               "4": null
             },
             "Net Income": {
-              "0": 112010000000.0,
-              "1": 93736000000.0,
-              "2": 96995000000.0,
-              "3": 99803000000.0,
+              "0": 132175000000.0,
+              "1": 112010000000.0,
+              "2": 93736000000.0,
+              "3": 96995000000.0,
               "4": null
             },
             "Total Receivables": {
-              "0": 72957000000.0,
-              "1": 66243000000.0,
-              "2": 60985000000.0,
-              "3": 60932000000.0,
+              "0": 83713000000.0,
+              "1": 72957000000.0,
+              "2": 66243000000.0,
+              "3": 60985000000.0,
               "4": null
             },
             "Net Sales": {
-              "0": 416161000000.0,
-              "1": 391035000000.0,
-              "2": 383285000000.0,
-              "3": 394328000000.0,
+              "0": 478834000000.0,
+              "1": 416161000000.0,
+              "2": 391035000000.0,
+              "3": 383285000000.0,
               "4": null
             },
             "Total Assets": {
-              "0": 359241000000.0,
-              "1": 364980000000.0,
-              "2": 352583000000.0,
-              "3": 352755000000.0,
+              "0": 404548000000.0,
+              "1": 359241000000.0,
+              "2": 364980000000.0,
+              "3": 352583000000.0,
               "4": null
             },
             "Total Long-term Debt": {
-              "0": 78328000000.0,
-              "1": 85750000000.0,
-              "2": 95281000000.0,
-              "3": 98959000000.0,
+              "0": 68208000000.0,
+              "1": 78328000000.0,
+              "2": 85750000000.0,
+              "3": 95281000000.0,
               "4": null
             },
             "EBIT": {
-              "0": 133050000000.0,
-              "1": 123216000000.0,
-              "2": 114301000000.0,
-              "3": 119437000000.0,
+              "0": 158063000000.0,
+              "1": 133050000000.0,
+              "2": 123216000000.0,
+              "3": 114301000000.0,
               "4": null
             },
             "Gross Profit": {
-              "0": 195201000000.0,
-              "1": 180683000000.0,
-              "2": 169148000000.0,
-              "3": 170782000000.0,
+              "0": 233602000000.0,
+              "1": 195201000000.0,
+              "2": 180683000000.0,
+              "3": 169148000000.0,
               "4": null
             },
             "Total Current Liabilities": {
-              "0": 165631000000.0,
-              "1": 176392000000.0,
-              "2": 145308000000.0,
-              "3": 153982000000.0,
+              "0": 169915000000.0,
+              "1": 165631000000.0,
+              "2": 176392000000.0,
+              "3": 145308000000.0,
               "4": null
             },
             "Retained Earnings": {
-              "0": -14264000000.0,
-              "1": -19154000000.0,
-              "2": -214000000.0,
-              "3": -3068000000.0,
+              "0": 13700000000.0,
+              "1": -14264000000.0,
+              "2": -19154000000.0,
+              "3": -214000000.0,
               "4": null
             },
             "Total Revenue": {
-              "0": 416161000000.0,
-              "1": 391035000000.0,
-              "2": 383285000000.0,
-              "3": 394328000000.0,
+              "0": 478834000000.0,
+              "1": 416161000000.0,
+              "2": 391035000000.0,
+              "3": 383285000000.0,
               "4": null
             },
             "Total Liabilities": {
-              "0": 285508000000.0,
-              "1": 308030000000.0,
-              "2": 290437000000.0,
-              "3": 302083000000.0,
+              "0": 292455000000.0,
+              "1": 285508000000.0,
+              "2": 308030000000.0,
+              "3": 290437000000.0,
               "4": null
             },
             "Total Operating Expenses": {
-              "0": 62151000000.0,
-              "1": 57467000000.0,
-              "2": 54847000000.0,
-              "3": 51345000000.0,
+              "0": 75539000000.0,
+              "1": 62151000000.0,
+              "2": 57467000000.0,
+              "3": 54847000000.0,
               "4": null
             },
             "Market Value": {
-              "0": 3794106195799.8306,
-              "1": 3553436310528.0,
-              "2": null,
-              "3": 2220984564024.6094,
-              "4": null
+              "0": null,
+              "1": 3794106195799.8306,
+              "2": 3553436310528.0,
+              "3": null,
+              "4": 2220984564024.6094
             }
           }
         },
         "piotroski": {
           "ticker": "AAPL",
-          "requested_year": 2025,
+          "requested_year": 2026,
           "current_year": 2025,
           "previous_year": 2024,
-          "backtracked": 0,
-          "data_note": "Calculation uses requested year 2025 and previous year 2024.",
+          "backtracked": 1,
+          "data_note": "Requested year 2026, but complete data was unavailable. Calculation uses 2025 and 2024.",
           "piotroski_score": 8,
           "classification": "Strong",
           "signals": {
@@ -477,101 +289,99 @@
         },
         "beneish": {
           "ticker": "AAPL",
-          "current_year": 2025,
-          "previous_year": 2024,
-          "DSRI": 1.0348591112127394,
-          "GMI": 0.9851015489396862,
-          "AQI": 0.9862681807116949,
-          "SGI": 1.0642551178283275,
-          "DEPI": 1.0538504814640368,
-          "SGAI": 1.01621089694579,
-          "LVGI": 0.9455040776713899,
-          "TATA": 0.0014697654220982572,
-          "M_score": -2.3759263596285907,
+          "current_year": 2026,
+          "previous_year": 2025,
+          "DSRI": 0.9972460771605173,
+          "GMI": 0.9614552679381199,
+          "AQI": 0.9823726540629757,
+          "SGI": 1.150597965691163,
+          "DEPI": 0.9277879040221073,
+          "SGAI": 1.0563297437083614,
+          "LVGI": 0.8667629501232443,
+          "TATA": -0.031941821489662535,
+          "M_score": -2.499553664298765,
           "interpretation": "Unlikely to be manipulating earnings",
           "backtracked": 0,
-          "data_note": "Calculation uses requested year 2025 and previous year 2024.",
+          "data_note": "Calculation uses requested year 2026 and previous year 2025.",
           "data": {
             "ticker": "AAPL",
-            "year": 2024,
-            "statement_date": "2024-09-30T00:00:00",
-            "receivables": 66243000000.0,
-            "revenue": 391035000000.0,
-            "cogs": 210352000000.0,
-            "gross_profit": 180683000000.0,
-            "current_assets": 152987000000.0,
-            "total_assets": 364980000000.0,
-            "ppe": 45680000000.0,
-            "depreciation": 11445000000.0,
-            "operating_expenses": 57467000000.0,
-            "current_liabilities": 176392000000.0,
-            "long_term_debt": 85750000000.0,
-            "net_income": 93736000000.0,
-            "operating_cash_flow": 118254000000.0
+            "year": 2025,
+            "statement_date": "2025-09-30T00:00:00",
+            "receivables": 72957000000.0,
+            "revenue": 416161000000.0,
+            "cogs": 220960000000.0,
+            "gross_profit": 195201000000.0,
+            "current_assets": 147957000000.0,
+            "total_assets": 359241000000.0,
+            "ppe": 49834000000.0,
+            "depreciation": 11698000000.0,
+            "operating_expenses": 62151000000.0,
+            "current_liabilities": 165631000000.0,
+            "long_term_debt": 78328000000.0,
+            "net_income": 112010000000.0,
+            "operating_cash_flow": 111482000000.0
           }
         },
         "dupont": {
           "ticker": "AAPL",
-          "requested_year": 2025,
-          "year": 2025,
+          "requested_year": 2026,
+          "year": 2026,
           "backtracked": 0,
-          "data_note": "DuPont calculation uses requested year 2025.",
-          "profit_margin": 0.2691506412181824,
-          "asset_turnover": 1.1584451663368045,
-          "equity_multiplier": 4.8721874872852045,
-          "roe": 1.5191298333175103,
-          "primary_driver": "Operational-Driven",
+          "data_note": "DuPont calculation uses requested year 2026.",
+          "profit_margin": 0.27603511864236874,
+          "asset_turnover": 1.1836271591998972,
+          "equity_multiplier": 3.609038923037121,
+          "roe": 1.1791548089532797,
+          "primary_driver": "Stable Operating Base",
           "classification": "High Quality / Strong Return",
           "trend": {
-            "previous_year": 2024,
-            "previous_profit_margin": 0.23971255769943867,
-            "previous_asset_turnover": 1.0713874732862074,
-            "previous_equity_multiplier": 6.408779631255487,
-            "previous_roe": 1.645935030728709,
-            "roe_change": -0.12680519741119878
+            "previous_year": 2025,
+            "previous_profit_margin": 0.2691506412181824,
+            "previous_asset_turnover": 1.1584451663368045,
+            "previous_equity_multiplier": 4.8721874872852045,
+            "previous_roe": 1.5191298333175103,
+            "roe_change": -0.33997502436423055
           }
         },
         "cash_quality": {
           "ticker": "AAPL",
-          "requested_year": 2025,
-          "year": 2025,
+          "requested_year": 2026,
+          "year": 2026,
           "backtracked": 0,
-          "data_note": "Cash quality calculation uses requested year 2025.",
-          "operating_cash_flow": 111482000000.0,
-          "capital_expenditure": 12715000000.0,
-          "free_cash_flow": 98767000000.0,
-          "cash_conversion_ratio": 0.995286135166503,
-          "fcf_conversion_ratio": 0.8817694848674226,
-          "fcf_trend": "Declining",
+          "data_note": "Cash quality calculation uses requested year 2026.",
+          "operating_cash_flow": 145097000000.0,
+          "capital_expenditure": 9041000000.0,
+          "free_cash_flow": 136056000000.0,
+          "cash_conversion_ratio": 1.09776432759599,
+          "fcf_conversion_ratio": 1.0293625874787213,
+          "fcf_trend": "Improving",
           "conversion_level": "Strong",
-          "overall_cash_quality": "Watch"
+          "overall_cash_quality": "Strong"
         },
         "roic_wacc": {
           "ticker": "AAPL",
-          "requested_year": 2025,
-          "year": 2025,
+          "requested_year": 2026,
+          "year": 2026,
           "backtracked": 0,
-          "data_note": "ROIC/WACC calculation uses requested year 2025.",
-          "nopat": 112331000000.0,
-          "invested_capital": 138913000000.0,
-          "roic": 0.8086428196065163,
-          "beta": 1.086,
+          "data_note": "ROIC/WACC calculation uses requested year 2026.",
+          "nopat": 131001000000.0,
+          "invested_capital": 177911000000.0,
+          "roic": 0.7363288385765917,
+          "beta": 1.071,
           "risk_free_rate": 0.0425,
           "market_risk_premium": 0.055,
-          "cost_of_equity": 0.10223000000000002,
+          "cost_of_equity": 0.101405,
           "pre_tax_cost_of_debt": 0.0575,
-          "after_tax_cost_of_debt": 0.04854590379556558,
-          "equity_weight": 0.9827401544042006,
-          "debt_weight": 0.017259845595799427,
-          "wacc": 0.10130342078856143,
-          "economic_spread": 0.7073393988179548,
+          "after_tax_cost_of_debt": 0.04765541271518319,
+          "equity_weight": 0.9864786398055356,
+          "debt_weight": 0.013521360194464408,
+          "wacc": 0.1006782324700182,
+          "economic_spread": 0.6356506061065735,
           "value_creation": "Strong Value Creation"
         }
       },
-      "llm_report_paragraphs": [
-        "Mistral API key not configured. Generated report unavailable."
-      ],
-      "llm_report_markdown": "Mistral API key not configured. Generated report unavailable."
+      "llm_report_paragraphs": [],
+      "llm_report_markdown": ""
     },
     {
       "id": "msft",
@@ -579,10 +389,10 @@
       "ticker": "MSFT",
       "sector": "Technology",
       "fiscal_year": "FY2026",
-      "generated_at": "Aug 17, 2026",
+      "generated_at": "Dec 24, 2026",
       "business_overview": "Microsoft Corporation, a technology company, develops and supports a portfolio of technology solutions for individuals and businesses worldwide. Its products include operating systems, server applications, business solution applications, software development tools, desktop and server management tools, and video games; and devices, such as PCs, tablets, gaming and entertainment consoles, other intelligent devices, and related accessories. The company's Productivity and Business Processes segment offers Microsoft 365 Commercial, Enterprise Mobility + Security, Power BI, Exchange, SharePoint, Microsoft Teams, Microsoft 365 Security and Compliance, Microsoft 365 Copilot, and Windows Commercial on-premises and Office licensed on-premises. This segment also provides Microsoft 365 Consumer products and cloud services; LinkedIn, including talent solutions, marketing solutions, subscriptions, and sales solutions; Dynamics 365, a set of cloud-based applications; and on-premises ERP and CRM applications. Its Intelligent Cloud segment offers server products and cloud services; cloud and AI consumption-based services, GitHub cloud services, health and life sciences cloud services, as well as virtual desktop offerings, and other cloud services; SQL Server, Windows Server, Visual Studio, System Center, and related client access licenses; and enterprise support services, industry solutions, Microsoft partner network, and learning experience. The company's More Personal Computing segment provides Windows OEM licensing and devices comprising Surface and PC accessories; XBOX hardware, and XBOX first- and third-party content and services; XBOX Game Pass and other subscriptions; XBOX Cloud Gaming, advertising, and other cloud services; and search advertising consisting of Bing, Copilot, Microsoft News, Microsoft Edge, and third-party affiliates. It sells its products through partners and retail networks. The company was founded in 1975 and is headquartered in Redmond, Washington.",
       "rule_based": {
-        "composite_confidence": 84,
+        "composite_confidence": 85,
         "confidence_label": "High",
         "metrics": [
           {
@@ -594,6 +404,21 @@
             "name": "Altman Z-Score",
             "result": "9.81 (Safe Zone)",
             "flag": "good"
+          },
+          {
+            "name": "DuPont ROE",
+            "result": "30.2% (Operational-Driven)",
+            "flag": "good"
+          },
+          {
+            "name": "ROIC vs WACC",
+            "result": "ROIC 26.6% vs WACC 10.0% (Spread +16.5%)",
+            "flag": "good"
+          },
+          {
+            "name": "Cash Quality",
+            "result": "Watch (FCF Conversion 50%)",
+            "flag": "neutral"
           },
           {
             "name": "Beneish M-Score",
@@ -609,46 +434,246 @@
       },
       "agreement": {
         "status": "agreement",
-        "gap_points": 11,
-        "explanation": "Rule-based confidence (84%) and trained model (95%) independently converge. This reinforces the low-distress conclusion.",
-        "next_step": null
+        "gap_points": 10,
+        "explanation": "Rule-based confidence (85%) and trained model confidence (95%) independently converge with a 10-point gap, confirming consistent financial signals.",
+        "next_step": "Standard due diligence checklist."
       },
-      "valuation_standing": "Microsoft\u2019s financial profile, based on the available data, appears robust across multiple analytical frameworks, though some metrics rely on backtracked data from earlier years. The company demonstrates strong solvency, profitability, and operational efficiency, with no immediate red flags for financial distress or earnings manipulation. However, the analysis is constrained by incomplete 2026 data, requiring reliance on 2025 figures for key models like Altman Z-Score and Piotroski F-Score. This limitation does not undermine the overall positive signals but warrants caution in interpreting trends for the requested year.",
-      "risk_factors": [
-        "The strongest financial signals highlight Microsoft\u2019s stability and growth.",
-        "The **Altman Z-Score (9.",
-        "81 in 2025)** places the company firmly in the \"Safe Zone,\" reflecting exceptional liquidity, profitability, and leverage ratios."
-      ],
-      "conclusion": "The strongest financial signals highlight Microsoft\u2019s stability and growth. The **Altman Z-Score (9.81 in 2025)** places the company firmly in the \"Safe Zone,\" reflecting exceptional liquidity, profitability, and leverage ratios. The **bankruptcy probability model (5.2% for 2026)** suggests a very low risk of financial distress, supported by consistent revenue growth, high retained earnings ($328B projected for 2026), and manageable long-term debt. The **Beneish M-Score (-2.62 for 2026)** further indicates that earnings manipulation is unlikely, bolstered by strong operating cash flow ($136B in 2025) exceeding net income. The **Piotroski F-Score (5/9)** signals moderate financial health, with positive trends in operating cash flow, leverage reduction, and current ratio improvement, though some efficiency metrics (e.g., asset turnover) show stagnation.",
-      "raw_altman": {
-        "z_score": 9.812237176625214,
-        "classification": "Safe Zone",
-        "backtracked": true,
-        "data_note": "Requested year 2026, but complete data was unavailable. Calculation uses 2025."
-      },
-      "raw_piotroski": {
-        "score": 5,
-        "classification": "Moderate",
-        "signals": {
-          "positive_net_income": 1,
-          "positive_operating_cash_flow": 1,
-          "improving_roa": 0,
-          "cash_flow_greater_than_net_income": 1,
-          "lower_leverage": 1,
-          "improving_current_ratio": 1,
-          "no_new_shares": 0,
-          "improving_gross_margin": 0,
-          "improving_asset_turnover": 0
+      "valuation_standing": "ROIC spread (16.51%) and return metrics indicate standing.",
+      "conclusion": "Standing analysis complete.",
+      "raw_details": {
+        "altman": {
+          "ticker": "MSFT",
+          "requested_year": 2026,
+          "year": 2025,
+          "backtracked": 1,
+          "data_note": "Requested year 2026, but complete data was unavailable. Calculation uses 2025.",
+          "altman_z_score": 9.812237176625214,
+          "altman_classification": "Safe Zone",
+          "data": {
+            "ticker": {
+              "0": "MSFT",
+              "1": "MSFT",
+              "2": "MSFT",
+              "3": "MSFT",
+              "4": "MSFT"
+            },
+            "year": {
+              "0": 2026,
+              "1": 2025,
+              "2": 2024,
+              "3": 2023,
+              "4": 2022
+            },
+            "statement_date": {
+              "0": "2026-06-30T00:00:00",
+              "1": "2025-06-30T00:00:00",
+              "2": "2024-06-30T00:00:00",
+              "3": "2023-06-30T00:00:00",
+              "4": "2022-06-30T00:00:00"
+            },
+            "Current Assets": {
+              "0": 207710000000.0,
+              "1": 191131000000.0,
+              "2": 159734000000.0,
+              "3": 184257000000.0,
+              "4": null
+            },
+            "Cost of Goods Sold": {
+              "0": 106374000000.0,
+              "1": 87831000000.0,
+              "2": 74114000000.0,
+              "3": 65863000000.0,
+              "4": null
+            },
+            "Depreciation and Amortization": {
+              "0": 38534000000.0,
+              "1": 29433000000.0,
+              "2": 20958000000.0,
+              "3": 13861000000.0,
+              "4": null
+            },
+            "EBITDA": {
+              "0": 207519000000.0,
+              "1": 155445000000.0,
+              "2": 131680000000.0,
+              "3": 105140000000.0,
+              "4": null
+            },
+            "Inventory": {
+              "0": 1397000000.0,
+              "1": 938000000.0,
+              "2": 1246000000.0,
+              "3": 2500000000.0,
+              "4": null
+            },
+            "Net Income": {
+              "0": 133749000000.0,
+              "1": 101832000000.0,
+              "2": 88136000000.0,
+              "3": 72361000000.0,
+              "4": null
+            },
+            "Total Receivables": {
+              "0": 80876000000.0,
+              "1": 69905000000.0,
+              "2": 56924000000.0,
+              "3": 48688000000.0,
+              "4": null
+            },
+            "Net Sales": {
+              "0": 331839000000.0,
+              "1": 281724000000.0,
+              "2": 245122000000.0,
+              "3": 211915000000.0,
+              "4": null
+            },
+            "Total Assets": {
+              "0": 758376000000.0,
+              "1": 619003000000.0,
+              "2": 512163000000.0,
+              "3": 411976000000.0,
+              "4": null
+            },
+            "Total Long-term Debt": {
+              "0": 31067000000.0,
+              "1": 40152000000.0,
+              "2": 42688000000.0,
+              "3": 41990000000.0,
+              "4": null
+            },
+            "EBIT": {
+              "0": 168985000000.0,
+              "1": 126012000000.0,
+              "2": 110722000000.0,
+              "3": 91279000000.0,
+              "4": null
+            },
+            "Gross Profit": {
+              "0": 225465000000.0,
+              "1": 193893000000.0,
+              "2": 171008000000.0,
+              "3": 146052000000.0,
+              "4": null
+            },
+            "Total Current Liabilities": {
+              "0": 168825000000.0,
+              "1": 141218000000.0,
+              "2": 125286000000.0,
+              "3": 104149000000.0,
+              "4": null
+            },
+            "Retained Earnings": {
+              "0": 328265000000.0,
+              "1": 237731000000.0,
+              "2": 173144000000.0,
+              "3": 118848000000.0,
+              "4": null
+            },
+            "Total Revenue": {
+              "0": 331839000000.0,
+              "1": 281724000000.0,
+              "2": 245122000000.0,
+              "3": 211915000000.0,
+              "4": null
+            },
+            "Total Liabilities": {
+              "0": 315989000000.0,
+              "1": 275524000000.0,
+              "2": 243686000000.0,
+              "3": 205753000000.0,
+              "4": null
+            },
+            "Total Operating Expenses": {
+              "0": 70228000000.0,
+              "1": 65365000000.0,
+              "2": 61575000000.0,
+              "3": 57529000000.0,
+              "4": null
+            },
+            "Market Value": {
+              "0": null,
+              "1": 3697019828204.375,
+              "2": 3394558918338.5938,
+              "3": 2532081757303.3594,
+              "4": 1920839112834.375
+            }
+          }
         },
-        "backtracked": true,
-        "data_note": "Requested year 2026, but complete data was unavailable. Calculation uses 2025 and 2024."
-      },
-      "raw_beneish": {
-        "score": -2.6227523005277384,
-        "interpretation": "Unlikely to be manipulating earnings",
-        "backtracked": false,
-        "data_note": "Calculation uses requested year 2026 and previous year 2025.",
-        "indices": {
+        "piotroski": {
+          "ticker": "MSFT",
+          "requested_year": 2026,
+          "current_year": 2025,
+          "previous_year": 2024,
+          "backtracked": 1,
+          "data_note": "Requested year 2026, but complete data was unavailable. Calculation uses 2025 and 2024.",
+          "piotroski_score": 5,
+          "classification": "Moderate",
+          "signals": {
+            "positive_net_income": 1,
+            "positive_operating_cash_flow": 1,
+            "improving_roa": 0,
+            "cash_flow_greater_than_net_income": 1,
+            "lower_leverage": 1,
+            "improving_current_ratio": 1,
+            "no_new_shares": 0,
+            "improving_gross_margin": 0,
+            "improving_asset_turnover": 0
+          },
+          "data": {
+            "ticker": {
+              "0": "MSFT",
+              "1": "MSFT"
+            },
+            "year": {
+              "0": 2025,
+              "1": 2024
+            },
+            "statement_date": {
+              "0": "2025-06-30T00:00:00",
+              "1": "2024-06-30T00:00:00"
+            },
+            "net_income": {
+              "0": 101832000000.0,
+              "1": 88136000000.0
+            },
+            "operating_cash_flow": {
+              "0": 136162000000.0,
+              "1": 118548000000.0
+            },
+            "total_assets": {
+              "0": 619003000000.0,
+              "1": 512163000000.0
+            },
+            "current_assets": {
+              "0": 191131000000.0,
+              "1": 159734000000.0
+            },
+            "current_liabilities": {
+              "0": 141218000000.0,
+              "1": 125286000000.0
+            },
+            "long_term_debt": {
+              "0": 40152000000.0,
+              "1": 42688000000.0
+            },
+            "gross_profit": {
+              "0": 193893000000.0,
+              "1": 171008000000.0
+            },
+            "total_revenue": {
+              "0": 281724000000.0,
+              "1": 245122000000.0
+            },
+            "shares_outstanding": {
+              "0": 7432540160.0,
+              "1": 7432309760.0
+            }
+          }
+        },
+        "beneish": {
+          "ticker": "MSFT",
+          "current_year": 2026,
+          "previous_year": 2025,
           "DSRI": 0.9822178979858014,
           "GMI": 1.0129466591126193,
           "AQI": 0.879390640826282,
@@ -656,15 +681,90 @@
           "DEPI": 1.1072873345112997,
           "SGAI": 0.9121399028986087,
           "LVGI": 0.8995765659881064,
-          "TATA": -0.06485701024294017
+          "TATA": -0.06485701024294017,
+          "M_score": -2.6227523005277384,
+          "interpretation": "Unlikely to be manipulating earnings",
+          "backtracked": 0,
+          "data_note": "Calculation uses requested year 2026 and previous year 2025.",
+          "data": {
+            "ticker": "MSFT",
+            "year": 2025,
+            "statement_date": "2025-06-30T00:00:00",
+            "receivables": 69905000000.0,
+            "revenue": 281724000000.0,
+            "cogs": 87831000000.0,
+            "gross_profit": 193893000000.0,
+            "current_assets": 191131000000.0,
+            "total_assets": 619003000000.0,
+            "ppe": 229789000000.0,
+            "depreciation": 29433000000.0,
+            "operating_expenses": 65365000000.0,
+            "current_liabilities": 141218000000.0,
+            "long_term_debt": 40152000000.0,
+            "net_income": 101832000000.0,
+            "operating_cash_flow": 136162000000.0
+          }
+        },
+        "dupont": {
+          "ticker": "MSFT",
+          "requested_year": 2026,
+          "year": 2026,
+          "backtracked": 0,
+          "data_note": "DuPont calculation uses requested year 2026.",
+          "profit_margin": 0.4030538905915218,
+          "asset_turnover": 0.4375652710528814,
+          "equity_multiplier": 1.7142818392041357,
+          "roe": 0.30233483352810997,
+          "primary_driver": "Operational-Driven",
+          "classification": "High Quality / Strong Return",
+          "trend": {
+            "previous_year": 2025,
+            "previous_profit_margin": 0.3614601524896707,
+            "previous_asset_turnover": 0.4551254194244616,
+            "previous_equity_multiplier": 1.8021567548525528,
+            "previous_roe": 0.29647227341409516,
+            "roe_change": 0.005862560114014814
+          }
+        },
+        "cash_quality": {
+          "ticker": "MSFT",
+          "requested_year": 2026,
+          "year": 2026,
+          "backtracked": 0,
+          "data_note": "Cash quality calculation uses requested year 2026.",
+          "operating_cash_flow": 182935000000.0,
+          "capital_expenditure": 115948000000.0,
+          "free_cash_flow": 66987000000.0,
+          "cash_conversion_ratio": 1.367748543914347,
+          "fcf_conversion_ratio": 0.5008411277841329,
+          "fcf_trend": "Declining",
+          "conversion_level": "Moderate",
+          "overall_cash_quality": "Watch"
+        },
+        "roic_wacc": {
+          "ticker": "MSFT",
+          "requested_year": 2026,
+          "year": 2026,
+          "backtracked": 0,
+          "data_note": "ROIC/WACC calculation uses requested year 2026.",
+          "nopat": 136208219924.78937,
+          "invested_capital": 512900000000.0,
+          "roic": 0.2655648662990629,
+          "beta": 1.057,
+          "risk_free_rate": 0.0425,
+          "market_risk_premium": 0.055,
+          "cost_of_equity": 0.100635,
+          "pre_tax_cost_of_debt": 0.09820710078218045,
+          "after_tax_cost_of_debt": 0.07915859029804533,
+          "equity_weight": 0.9909916148486472,
+          "debt_weight": 0.009008385151352773,
+          "wacc": 0.10044153222973654,
+          "economic_spread": 0.16512333406932636,
+          "value_creation": "Strong Value Creation"
         }
       },
-      "llm_report_paragraphs": [
-        "### **Financial Assessment of Microsoft (MSFT) \u2013 Requested Year 2026**",
-        "Microsoft\u2019s financial profile, based on the available data, appears robust across multiple analytical frameworks, though some metrics rely on backtracked data from earlier years. The company demonstrates strong solvency, profitability, and operational efficiency, with no immediate red flags for financial distress or earnings manipulation. However, the analysis is constrained by incomplete 2026 data, requiring reliance on 2025 figures for key models like Altman Z-Score and Piotroski F-Score. This limitation does not undermine the overall positive signals but warrants caution in interpreting trends for the requested year.",
-        "The strongest financial signals highlight Microsoft\u2019s stability and growth. The **Altman Z-Score (9.81 in 2025)** places the company firmly in the \"Safe Zone,\" reflecting exceptional liquidity, profitability, and leverage ratios. The **bankruptcy probability model (5.2% for 2026)** suggests a very low risk of financial distress, supported by consistent revenue growth, high retained earnings ($328B projected for 2026), and manageable long-term debt. The **Beneish M-Score (-2.62 for 2026)** further indicates that earnings manipulation is unlikely, bolstered by strong operating cash flow ($136B in 2025) exceeding net income. The **Piotroski F-Score (5/9)** signals moderate financial health, with positive trends in operating cash flow, leverage reduction, and current ratio improvement, though some efficiency metrics (e.g., asset turnover) show stagnation.",
-        "Potential concerns are minor but worth monitoring. The Piotroski score\u2019s \"Moderate\" classification stems from flat gross margins and asset turnover, suggesting that while Microsoft remains highly profitable, its operational efficiency may not be accelerating. The slight increase in long-term debt (from $40.2B in 2025 to $42.7B in 2024) is offset by strong cash flows, but leverage dynamics should be watched. Additionally, the backtracked data for Altman and Piotroski (using 2025 instead of 2026) means the analysis may not fully capture recent shifts in Microsoft\u2019s financials. While no conflicting signals emerge, the reliance on prior-year data underscores the need for updated figures to confirm trends. Overall, the assessment reflects a financially sound company with no urgent vulnerabilities."
-      ]
+      "llm_report_paragraphs": [],
+      "llm_report_markdown": ""
     },
     {
       "id": "nvda",
@@ -672,11 +772,11 @@
       "ticker": "NVDA",
       "sector": "Technology",
       "fiscal_year": "FY2026",
-      "generated_at": "Aug 17, 2026",
-      "business_overview": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and Graphics segments. The Compute & Networking segment provides data center accelerated computing and networking platforms and artificial intelligence solutions and software, and automotive platforms and autonomous and electric vehicle solutions, including software. The Graphics segment offers GeForce GPUs for gaming and PCs; Quadro/NVIDIA RTX GPUs for enterprise workstation graphics. The company's products are used in gaming, professional visualization, data center, and automotive markets. It sells its products to original equipment manufacturers, original device manufacturers, system integrators and distributors, independent software vendors, cloud service providers, add-in board manufacturers, distributors, automotive manufacturers and tier-1 automotive suppliers, and other ecosystem participants. NVIDIA Corporation was incorporated in 1993 and is headquartered in Santa Clara, California.",
+      "generated_at": "Dec 24, 2026",
+      "business_overview": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and Graphics segments. The Compute & Networking segment provides data center accelerated computing and networking platforms and artificial intelligence solutions and software, and automotive platforms and autonomous and electric vehicle solutions, including software. The Graphics segment offers GeForce GPUs for gaming and PCs; Quadro/NVIDIA RTX GPUs for enterprise workstation graphics. The company's products are used in gaming, professional visualization, data center, and automotive markets. It sells its products to original equipment manufacturers, original device manufacturers, system integrators and distributors, independent software vendors, cloud service providers, add-in board manufacturers, distributors, automotive manufacturers and tier-1 automotive suppliers, and other ecosystem participants. It has a collaboration with Cisco to develop Ultra-Dense Small Form Factor Pluggable (USFP), a high-density optical module pluggable transceiver. It has a collaboration with ChipAgents to develop Build-A-Chip-Bench, a benchmark for AI agents carrying chip design tasks and The Company has a strategic alliance with MediaTek to build the next generations of AI computing platforms. NVIDIA Corporation was incorporated in 1993 and is headquartered in Santa Clara, California.",
       "rule_based": {
-        "composite_confidence": 42,
-        "confidence_label": "Low",
+        "composite_confidence": 69,
+        "confidence_label": "Medium",
         "metrics": [
           {
             "name": "Piotroski F-Score",
@@ -687,6 +787,21 @@
             "name": "Altman Z-Score",
             "result": "0.00 (Unknown)",
             "flag": "warn"
+          },
+          {
+            "name": "DuPont ROE",
+            "result": "76.3% (Stable Operating Base)",
+            "flag": "good"
+          },
+          {
+            "name": "ROIC vs WACC",
+            "result": "ROIC 107.3% vs WACC 17.0% (Spread +90.4%)",
+            "flag": "good"
+          },
+          {
+            "name": "Cash Quality",
+            "result": "Strong (FCF Conversion 81%)",
+            "flag": "good"
           },
           {
             "name": "Beneish M-Score",
@@ -702,46 +817,89 @@
       },
       "agreement": {
         "status": "divergence",
-        "gap_points": 53,
-        "explanation": "Divergence driven by a 53-point gap between rule-based confidence (42%) and trained model confidence (95%). Analyst review is recommended.",
-        "next_step": "Examine cash flows and capex financing terms in detail."
+        "gap_points": 26,
+        "explanation": "Divergence detected: 26-point gap between rule-based confidence (69%) and trained model confidence (95%). The signals differ primarily due to differing sensitivity to balance sheet ratios. Analyst review is recommended.",
+        "next_step": "Perform line-item cash flow and debt covenant audit."
       },
-      "valuation_standing": "NVIDIA\u2019s financial assessment presents a generally strong profile, though with some mixed signals and data limitations. The bankruptcy probability for 2026 is low (5.2%), suggesting minimal near-term distress risk based on the model\u2019s inputs. However, the Piotroski F-Score\u2014backtracked to 2025 due to unavailable 2026 data\u2014classifies the company as \"Strong\" with a score of 7 out of 9, reinforcing financial health. Meanwhile, the Beneish M-Score (-1.14) flags a *possible* earnings manipulation signal, though this is not conclusive and may reflect aggressive accounting rather than fraud.",
-      "risk_factors": [
-        "The strongest financial signals come from the Piotroski analysis, which highlights robust profitability, liquidity, and operational efficiency.",
-        "NVDA shows positive net income ($72.",
-        "9B in 2025), strong operating cash flow ($64."
-      ],
-      "conclusion": "The strongest financial signals come from the Piotroski analysis, which highlights robust profitability, liquidity, and operational efficiency. NVDA shows positive net income ($72.9B in 2025), strong operating cash flow ($64.1B), improving return on assets (ROA), and a healthier current ratio (4.4x in 2025 vs. 4.2x in 2024). Gross margins and asset turnover also improved, reflecting operational leverage. The low bankruptcy risk further supports the company\u2019s solid balance sheet and cash flow generation.",
-      "raw_altman": {
-        "z_score": 0.0,
-        "classification": "Unknown",
-        "backtracked": false,
-        "data_note": ""
-      },
-      "raw_piotroski": {
-        "score": 7,
-        "classification": "Strong",
-        "signals": {
-          "positive_net_income": 1,
-          "positive_operating_cash_flow": 1,
-          "improving_roa": 1,
-          "cash_flow_greater_than_net_income": 0,
-          "lower_leverage": 1,
-          "improving_current_ratio": 1,
-          "no_new_shares": 0,
-          "improving_gross_margin": 1,
-          "improving_asset_turnover": 1
+      "valuation_standing": "ROIC spread (90.35%) and return metrics indicate standing.",
+      "conclusion": "Standing analysis complete.",
+      "raw_details": {
+        "altman": {},
+        "piotroski": {
+          "ticker": "NVDA",
+          "requested_year": 2026,
+          "current_year": 2025,
+          "previous_year": 2024,
+          "backtracked": 1,
+          "data_note": "Requested year 2026, but complete data was unavailable. Calculation uses 2025 and 2024.",
+          "piotroski_score": 7,
+          "classification": "Strong",
+          "signals": {
+            "positive_net_income": 1,
+            "positive_operating_cash_flow": 1,
+            "improving_roa": 1,
+            "cash_flow_greater_than_net_income": 0,
+            "lower_leverage": 1,
+            "improving_current_ratio": 1,
+            "no_new_shares": 0,
+            "improving_gross_margin": 1,
+            "improving_asset_turnover": 1
+          },
+          "data": {
+            "ticker": {
+              "0": "NVDA",
+              "1": "NVDA"
+            },
+            "year": {
+              "0": 2025,
+              "1": 2024
+            },
+            "statement_date": {
+              "0": "2025-01-31T00:00:00",
+              "1": "2024-01-31T00:00:00"
+            },
+            "net_income": {
+              "0": 72880000000.0,
+              "1": 29760000000.0
+            },
+            "operating_cash_flow": {
+              "0": 64089000000.0,
+              "1": 28090000000.0
+            },
+            "total_assets": {
+              "0": 111601000000.0,
+              "1": 65728000000.0
+            },
+            "current_assets": {
+              "0": 80126000000.0,
+              "1": 44345000000.0
+            },
+            "current_liabilities": {
+              "0": 18047000000.0,
+              "1": 10631000000.0
+            },
+            "long_term_debt": {
+              "0": 8463000000.0,
+              "1": 8459000000.0
+            },
+            "gross_profit": {
+              "0": 97858000000.0,
+              "1": 44301000000.0
+            },
+            "total_revenue": {
+              "0": 130497000000.0,
+              "1": 60922000000.0
+            },
+            "shares_outstanding": {
+              "0": 24979499008.0,
+              "1": 2470000128.0
+            }
+          }
         },
-        "backtracked": true,
-        "data_note": "Requested year 2026, but complete data was unavailable. Calculation uses 2025 and 2024."
-      },
-      "raw_beneish": {
-        "score": -1.141952633776297,
-        "interpretation": "Possible earnings manipulation",
-        "backtracked": false,
-        "data_note": "Calculation uses requested year 2026 and previous year 2025.",
-        "indices": {
+        "beneish": {
+          "ticker": "NVDA",
+          "current_year": 2026,
+          "previous_year": 2025,
           "DSRI": 1.0078479608392223,
           "GMI": 1.055166995650228,
           "AQI": 1.5670780669967237,
@@ -749,15 +907,90 @@
           "DEPI": 1.0614992098210083,
           "SGAI": 0.8500720728792165,
           "LVGI": 0.8067658622145029,
-          "TATA": 0.08389143290958062
+          "TATA": 0.08389143290958062,
+          "M_score": -1.141952633776297,
+          "interpretation": "Possible earnings manipulation",
+          "backtracked": 0,
+          "data_note": "Calculation uses requested year 2026 and previous year 2025.",
+          "data": {
+            "ticker": "NVDA",
+            "year": 2025,
+            "statement_date": "2025-01-31T00:00:00",
+            "receivables": 23065000000.0,
+            "revenue": 130497000000.0,
+            "cogs": 32639000000.0,
+            "gross_profit": 97858000000.0,
+            "current_assets": 80126000000.0,
+            "total_assets": 111601000000.0,
+            "ppe": 8076000000.0,
+            "depreciation": 1864000000.0,
+            "operating_expenses": 16405000000.0,
+            "current_liabilities": 18047000000.0,
+            "long_term_debt": 8463000000.0,
+            "net_income": 72880000000.0,
+            "operating_cash_flow": 64089000000.0
+          }
+        },
+        "dupont": {
+          "ticker": "NVDA",
+          "requested_year": 2026,
+          "year": 2026,
+          "backtracked": 0,
+          "data_note": "DuPont calculation uses requested year 2026.",
+          "profit_margin": 0.5560253406070261,
+          "asset_turnover": 1.0441724733200195,
+          "equity_multiplier": 1.3147628947251309,
+          "roe": 0.7633333969089534,
+          "primary_driver": "Stable Operating Base",
+          "classification": "High Quality / Strong Return",
+          "trend": {
+            "previous_year": 2025,
+            "previous_profit_margin": 0.5584802715771244,
+            "previous_asset_turnover": 1.169317479234057,
+            "previous_equity_multiplier": 1.4068476054811099,
+            "previous_roe": 0.9187288060811578,
+            "roe_change": -0.1553954091722044
+          }
+        },
+        "cash_quality": {
+          "ticker": "NVDA",
+          "requested_year": 2026,
+          "year": 2026,
+          "backtracked": 0,
+          "data_note": "Cash quality calculation uses requested year 2026.",
+          "operating_cash_flow": 102718000000.0,
+          "capital_expenditure": 6042000000.0,
+          "free_cash_flow": 96676000000.0,
+          "cash_conversion_ratio": 0.855505675997568,
+          "fcf_conversion_ratio": 0.8051837723937468,
+          "fcf_trend": "Stable",
+          "conversion_level": "Strong",
+          "overall_cash_quality": "Strong"
+        },
+        "roic_wacc": {
+          "ticker": "NVDA",
+          "requested_year": 2026,
+          "year": 2026,
+          "backtracked": 0,
+          "data_note": "ROIC/WACC calculation uses requested year 2026.",
+          "nopat": 120286846963.59137,
+          "invested_capital": 112084000000.0,
+          "roic": 1.073184816419751,
+          "beta": 2.318,
+          "risk_free_rate": 0.0425,
+          "market_risk_premium": 0.055,
+          "cost_of_equity": 0.16999,
+          "pre_tax_cost_of_debt": 0.03467666354264293,
+          "after_tax_cost_of_debt": 0.02943459145687174,
+          "equity_weight": 0.9977947443214876,
+          "debt_weight": 0.002205255678512338,
+          "wacc": 0.16968003938716464,
+          "economic_spread": 0.9035047770325864,
+          "value_creation": "Strong Value Creation"
         }
       },
-      "llm_report_paragraphs": [
-        "### **Financial Assessment of NVDA (Requested Year: 2026)**",
-        "NVIDIA\u2019s financial assessment presents a generally strong profile, though with some mixed signals and data limitations. The bankruptcy probability for 2026 is low (5.2%), suggesting minimal near-term distress risk based on the model\u2019s inputs. However, the Piotroski F-Score\u2014backtracked to 2025 due to unavailable 2026 data\u2014classifies the company as \"Strong\" with a score of 7 out of 9, reinforcing financial health. Meanwhile, the Beneish M-Score (-1.14) flags a *possible* earnings manipulation signal, though this is not conclusive and may reflect aggressive accounting rather than fraud.",
-        "The strongest financial signals come from the Piotroski analysis, which highlights robust profitability, liquidity, and operational efficiency. NVDA shows positive net income ($72.9B in 2025), strong operating cash flow ($64.1B), improving return on assets (ROA), and a healthier current ratio (4.4x in 2025 vs. 4.2x in 2024). Gross margins and asset turnover also improved, reflecting operational leverage. The low bankruptcy risk further supports the company\u2019s solid balance sheet and cash flow generation.",
-        "However, potential concerns include the Beneish M-Score\u2019s \"possible earnings manipulation\" interpretation, driven by high asset quality (AQI) and total accruals (TATA) metrics. While not definitive, this warrants scrutiny, particularly given the rapid revenue growth (65% YoY in 2025). The Piotroski score also notes a rise in shares outstanding (from ~2.5B to ~25B), likely due to stock splits or equity issuance, which dilutes existing shareholders. Finally, the reliance on backtracked data for Piotroski (2025 instead of 2026) limits visibility into the most recent trends. Overall, NVDA appears financially resilient but should be monitored for accounting consistency and shareholder dilution."
-      ]
+      "llm_report_paragraphs": [],
+      "llm_report_markdown": ""
     },
     {
       "id": "tsla",
@@ -765,11 +998,11 @@
       "ticker": "TSLA",
       "sector": "Consumer Cyclical",
       "fiscal_year": "FY2025",
-      "generated_at": "Aug 17, 2026",
+      "generated_at": "Dec 24, 2026",
       "business_overview": "Tesla, Inc. designs, develops, manufactures, leases, and sells electric vehicles, and energy generation and storage systems in the United States, China, and internationally. The company operates in two segments, Automotive; and Energy Generation and Storage. The company offers electric vehicles, as well as sells automotive regulatory credits; and non-warranty maintenance services and collision, automotive insurance services, as well as part sales and retail merchandise sale. It also provides sedans and sport utility vehicles through direct and used vehicle sales, a network of Tesla Superchargers, and in-app upgrades; purchase financing and leasing services; services for electric vehicles through its company-owned service locations and Tesla mobile service technicians; and vehicle limited warranties and extended service plans. In addition, the company engages in the design, manufacture, installation, sale, and leasing of solar energy generation and energy storage products, and related services to residential, commercial, and industrial customers and utilities through its website, stores, and galleries, as well as through a network of channel partners. Further, it provides services and repairs to its energy product customers, including under warranty and extended service plans; and various financing options to its residential customers; lithium-ion battery energy storage products, such as Powerwall and Megapack; energy generation products, including solar panels and solar roof; self-driving development and artificial intelligence software, vehicle control and infotainment software, and battery and powertrain. The company was formerly known as Tesla Motors, Inc. and changed its name to Tesla, Inc. in February 2017. Tesla, Inc. was incorporated in 2003 and is headquartered in Austin, Texas.",
       "rule_based": {
-        "composite_confidence": 81,
-        "confidence_label": "High",
+        "composite_confidence": 64,
+        "confidence_label": "Medium",
         "metrics": [
           {
             "name": "Piotroski F-Score",
@@ -779,6 +1012,21 @@
           {
             "name": "Altman Z-Score",
             "result": "17.82 (Safe Zone)",
+            "flag": "good"
+          },
+          {
+            "name": "DuPont ROE",
+            "result": "4.6% (Stable Operating Base)",
+            "flag": "warn"
+          },
+          {
+            "name": "ROIC vs WACC",
+            "result": "ROIC 6.6% vs WACC 13.6% (Spread -7.0%)",
+            "flag": "warn"
+          },
+          {
+            "name": "Cash Quality",
+            "result": "Strong (FCF Conversion 164%)",
             "flag": "good"
           },
           {
@@ -794,47 +1042,247 @@
         "confidence_label": "High"
       },
       "agreement": {
-        "status": "agreement",
-        "gap_points": 14,
-        "explanation": "Rule-based confidence (81%) and trained model (95%) independently converge. This reinforces the low-distress conclusion.",
-        "next_step": null
+        "status": "divergence",
+        "gap_points": 31,
+        "explanation": "Divergence detected: 31-point gap between rule-based confidence (64%) and trained model confidence (95%). The signals differ primarily due to spread pressure below cost of capital. Analyst review is recommended.",
+        "next_step": "Perform line-item cash flow and debt covenant audit."
       },
-      "valuation_standing": "The financial analysis of TSLA presents a mixed but generally resilient picture, though some metrics rely on backtracked data due to gaps in the requested 2025 figures. The bankruptcy probability model estimates a low 5.2% risk for 2025, suggesting financial stability in the near term. Meanwhile, the Altman Z-Score\u2014calculated using 2024 data due to unavailability of 2025 inputs\u2014places TSLA firmly in the \"Safe Zone\" with an exceptionally high score of 17.8, indicating minimal distress risk. However, the Piotroski F-Score, also backtracked to 2024 and 2023, reflects a \"Moderate\" classification with a score of 4, signaling room for improvement in profitability and efficiency. The Beneish M-Score for 2025 (-2.9) suggests earnings manipulation is unlikely.",
-      "risk_factors": [
-        "The strongest financial signals come from TSLA\u2019s robust liquidity and market position.",
-        "The Altman Z-Score\u2019s high value underscores strong working capital, retained earnings, and profitability relative to its size, while the low bankruptcy probability reinforces confidence in its solvency.",
-        "The Beneish M-Score further supports this, as key components like the *Days Sales in Receivables Index (DSRI)* and *Asset Quality Index (AQI)* show no red flags for aggressive accounting."
-      ],
-      "conclusion": "The strongest financial signals come from TSLA\u2019s robust liquidity and market position. The Altman Z-Score\u2019s high value underscores strong working capital, retained earnings, and profitability relative to its size, while the low bankruptcy probability reinforces confidence in its solvency. The Beneish M-Score further supports this, as key components like the *Days Sales in Receivables Index (DSRI)* and *Asset Quality Index (AQI)* show no red flags for aggressive accounting. Additionally, the Piotroski F-Score highlights positive net income, strong operating cash flow, and an improving current ratio, all of which point to solid operational health.",
-      "raw_altman": {
-        "z_score": 17.820743345447564,
-        "classification": "Safe Zone",
-        "backtracked": true,
-        "data_note": "Requested year 2025, but complete data was unavailable. Calculation uses 2024."
-      },
-      "raw_piotroski": {
-        "score": 4,
-        "classification": "Moderate",
-        "signals": {
-          "positive_net_income": 1,
-          "positive_operating_cash_flow": 1,
-          "improving_roa": 0,
-          "cash_flow_greater_than_net_income": 1,
-          "lower_leverage": 0,
-          "improving_current_ratio": 1,
-          "no_new_shares": 0,
-          "improving_gross_margin": 0,
-          "improving_asset_turnover": 0
+      "valuation_standing": "ROIC spread (-7.02%) and return metrics indicate standing.",
+      "conclusion": "Standing analysis complete.",
+      "raw_details": {
+        "altman": {
+          "ticker": "TSLA",
+          "requested_year": 2025,
+          "year": 2024,
+          "backtracked": 1,
+          "data_note": "Requested year 2025, but complete data was unavailable. Calculation uses 2024.",
+          "altman_z_score": 17.820743345447564,
+          "altman_classification": "Safe Zone",
+          "data": {
+            "ticker": {
+              "0": "TSLA",
+              "1": "TSLA",
+              "2": "TSLA",
+              "3": "TSLA",
+              "4": "TSLA"
+            },
+            "year": {
+              "0": 2025,
+              "1": 2024,
+              "2": 2023,
+              "3": 2022,
+              "4": 2021
+            },
+            "statement_date": {
+              "0": "2025-12-31T00:00:00",
+              "1": "2024-12-31T00:00:00",
+              "2": "2023-12-31T00:00:00",
+              "3": "2022-12-31T00:00:00",
+              "4": "2021-12-31T00:00:00"
+            },
+            "Current Assets": {
+              "0": 68642000000.0,
+              "1": 58360000000.0,
+              "2": 49616000000.0,
+              "3": 40917000000.0,
+              "4": null
+            },
+            "Cost of Goods Sold": {
+              "0": 77733000000.0,
+              "1": 80240000000.0,
+              "2": 79113000000.0,
+              "3": 60609000000.0,
+              "4": null
+            },
+            "Depreciation and Amortization": {
+              "0": 6148000000.0,
+              "1": 5368000000.0,
+              "2": 4667000000.0,
+              "3": 3747000000.0,
+              "4": null
+            },
+            "EBITDA": {
+              "0": 11764000000.0,
+              "1": 14708000000.0,
+              "2": 14796000000.0,
+              "3": 17657000000.0,
+              "4": null
+            },
+            "Inventory": {
+              "0": 12392000000.0,
+              "1": 12017000000.0,
+              "2": 13626000000.0,
+              "3": 12839000000.0,
+              "4": null
+            },
+            "Net Income": {
+              "0": 3794000000.0,
+              "1": 7130000000.0,
+              "2": 14999000000.0,
+              "3": 12583000000.0,
+              "4": null
+            },
+            "Total Receivables": {
+              "0": 4576000000.0,
+              "1": 4418000000.0,
+              "2": 3508000000.0,
+              "3": 2952000000.0,
+              "4": null
+            },
+            "Net Sales": {
+              "0": 94827000000.0,
+              "1": 97690000000.0,
+              "2": 96773000000.0,
+              "3": 81462000000.0,
+              "4": null
+            },
+            "Total Assets": {
+              "0": 137806000000.0,
+              "1": 122070000000.0,
+              "2": 106618000000.0,
+              "3": 82338000000.0,
+              "4": null
+            },
+            "Total Long-term Debt": {
+              "0": 6584000000.0,
+              "1": 5535000000.0,
+              "2": 2682000000.0,
+              "3": 1029000000.0,
+              "4": null
+            },
+            "EBIT": {
+              "0": 5616000000.0,
+              "1": 9340000000.0,
+              "2": 10129000000.0,
+              "3": 13910000000.0,
+              "4": null
+            },
+            "Gross Profit": {
+              "0": 17094000000.0,
+              "1": 17450000000.0,
+              "2": 17660000000.0,
+              "3": 20853000000.0,
+              "4": null
+            },
+            "Total Current Liabilities": {
+              "0": 31714000000.0,
+              "1": 28821000000.0,
+              "2": 28748000000.0,
+              "3": 26709000000.0,
+              "4": null
+            },
+            "Retained Earnings": {
+              "0": 39003000000.0,
+              "1": 35209000000.0,
+              "2": 27882000000.0,
+              "3": 12885000000.0,
+              "4": null
+            },
+            "Total Revenue": {
+              "0": 94827000000.0,
+              "1": 97690000000.0,
+              "2": 96773000000.0,
+              "3": 81462000000.0,
+              "4": null
+            },
+            "Total Liabilities": {
+              "0": 54941000000.0,
+              "1": 48390000000.0,
+              "2": 43009000000.0,
+              "3": 36440000000.0,
+              "4": null
+            },
+            "Total Operating Expenses": {
+              "0": 12245000000.0,
+              "1": 9690000000.0,
+              "2": 8769000000.0,
+              "3": 7021000000.0,
+              "4": null
+            },
+            "Market Value": {
+              "0": null,
+              "1": 1296350631567.289,
+              "2": 789898012115.4688,
+              "3": 388971647934.5488,
+              "4": 353760626134.90625
+            }
+          }
         },
-        "backtracked": true,
-        "data_note": "Requested year 2025, but complete data was unavailable. Calculation uses 2024 and 2023."
-      },
-      "raw_beneish": {
-        "score": -2.897194363147655,
-        "interpretation": "Unlikely to be manipulating earnings",
-        "backtracked": false,
-        "data_note": "Calculation uses requested year 2025 and previous year 2024.",
-        "indices": {
+        "piotroski": {
+          "ticker": "TSLA",
+          "requested_year": 2025,
+          "current_year": 2024,
+          "previous_year": 2023,
+          "backtracked": 1,
+          "data_note": "Requested year 2025, but complete data was unavailable. Calculation uses 2024 and 2023.",
+          "piotroski_score": 4,
+          "classification": "Moderate",
+          "signals": {
+            "positive_net_income": 1,
+            "positive_operating_cash_flow": 1,
+            "improving_roa": 0,
+            "cash_flow_greater_than_net_income": 1,
+            "lower_leverage": 0,
+            "improving_current_ratio": 1,
+            "no_new_shares": 0,
+            "improving_gross_margin": 0,
+            "improving_asset_turnover": 0
+          },
+          "data": {
+            "ticker": {
+              "0": "TSLA",
+              "1": "TSLA"
+            },
+            "year": {
+              "0": 2024,
+              "1": 2023
+            },
+            "statement_date": {
+              "0": "2024-12-31T00:00:00",
+              "1": "2023-12-31T00:00:00"
+            },
+            "net_income": {
+              "0": 7130000000.0,
+              "1": 14999000000.0
+            },
+            "operating_cash_flow": {
+              "0": 14923000000.0,
+              "1": 13256000000.0
+            },
+            "total_assets": {
+              "0": 122070000000.0,
+              "1": 106618000000.0
+            },
+            "current_assets": {
+              "0": 58360000000.0,
+              "1": 49616000000.0
+            },
+            "current_liabilities": {
+              "0": 28821000000.0,
+              "1": 28748000000.0
+            },
+            "long_term_debt": {
+              "0": 5535000000.0,
+              "1": 2682000000.0
+            },
+            "gross_profit": {
+              "0": 17450000000.0,
+              "1": 17660000000.0
+            },
+            "total_revenue": {
+              "0": 97690000000.0,
+              "1": 96773000000.0
+            },
+            "shares_outstanding": {
+              "0": 3210060032.0,
+              "1": 3178919936.0
+            }
+          }
+        },
+        "beneish": {
+          "ticker": "TSLA",
+          "current_year": 2025,
+          "previous_year": 2024,
           "DSRI": 1.0670343553794226,
           "GMI": 0.9909086813068796,
           "AQI": 0.9424257100861338,
@@ -842,15 +1290,90 @@
           "DEPI": 0.9568592642174534,
           "SGAI": 1.3018265090489103,
           "LVGI": 0.987448190681115,
-          "TATA": -0.07948129979826712
+          "TATA": -0.07948129979826712,
+          "M_score": -2.897194363147655,
+          "interpretation": "Unlikely to be manipulating earnings",
+          "backtracked": 0,
+          "data_note": "Calculation uses requested year 2025 and previous year 2024.",
+          "data": {
+            "ticker": "TSLA",
+            "year": 2024,
+            "statement_date": "2024-12-31T00:00:00",
+            "receivables": 4418000000.0,
+            "revenue": 97690000000.0,
+            "cogs": 80240000000.0,
+            "gross_profit": 17450000000.0,
+            "current_assets": 58360000000.0,
+            "total_assets": 122070000000.0,
+            "ppe": 51506000000.0,
+            "depreciation": 5368000000.0,
+            "operating_expenses": 9690000000.0,
+            "current_liabilities": 28821000000.0,
+            "long_term_debt": 5535000000.0,
+            "net_income": 7130000000.0,
+            "operating_cash_flow": 14923000000.0
+          }
+        },
+        "dupont": {
+          "ticker": "TSLA",
+          "requested_year": 2025,
+          "year": 2025,
+          "backtracked": 0,
+          "data_note": "DuPont calculation uses requested year 2025.",
+          "profit_margin": 0.04000970187815706,
+          "asset_turnover": 0.6881195303542661,
+          "equity_multiplier": 1.6777578923018859,
+          "roe": 0.04619111971462312,
+          "primary_driver": "Stable Operating Base",
+          "classification": "Low Return",
+          "trend": {
+            "previous_year": 2024,
+            "previous_profit_margin": 0.07298597604667827,
+            "previous_asset_turnover": 0.8002785287130335,
+            "previous_equity_multiplier": 1.6741870448342546,
+            "previous_roe": 0.09778777447094483,
+            "roe_change": -0.05159665475632171
+          }
+        },
+        "cash_quality": {
+          "ticker": "TSLA",
+          "requested_year": 2025,
+          "year": 2025,
+          "backtracked": 0,
+          "data_note": "Cash quality calculation uses requested year 2025.",
+          "operating_cash_flow": 14747000000.0,
+          "capital_expenditure": 8527000000.0,
+          "free_cash_flow": 6220000000.0,
+          "cash_conversion_ratio": 3.8869267264101213,
+          "fcf_conversion_ratio": 1.6394306800210858,
+          "fcf_trend": "Improving",
+          "conversion_level": "Strong",
+          "overall_cash_quality": "Strong"
+        },
+        "roic_wacc": {
+          "ticker": "TSLA",
+          "requested_year": 2025,
+          "year": 2025,
+          "backtracked": 0,
+          "data_note": "ROIC/WACC calculation uses requested year 2025.",
+          "nopat": 4101871921.182266,
+          "invested_capital": 62033000000.0,
+          "roic": 0.06612402948724495,
+          "beta": 1.713,
+          "risk_free_rate": 0.0425,
+          "market_risk_premium": 0.055,
+          "cost_of_equity": 0.136715,
+          "pre_tax_cost_of_debt": 0.05133657351154314,
+          "after_tax_cost_of_debt": 0.03749573529499788,
+          "equity_weight": 0.9957904149961976,
+          "debt_weight": 0.004209585003802372,
+          "wacc": 0.1362973280712095,
+          "economic_spread": -0.07017329858396455,
+          "value_creation": "Destroying Value"
         }
       },
-      "llm_report_paragraphs": [
-        "### **Financial Assessment of TSLA (Requested Year: 2025)**",
-        "The financial analysis of TSLA presents a mixed but generally resilient picture, though some metrics rely on backtracked data due to gaps in the requested 2025 figures. The bankruptcy probability model estimates a low 5.2% risk for 2025, suggesting financial stability in the near term. Meanwhile, the Altman Z-Score\u2014calculated using 2024 data due to unavailability of 2025 inputs\u2014places TSLA firmly in the \"Safe Zone\" with an exceptionally high score of 17.8, indicating minimal distress risk. However, the Piotroski F-Score, also backtracked to 2024 and 2023, reflects a \"Moderate\" classification with a score of 4, signaling room for improvement in profitability and efficiency. The Beneish M-Score for 2025 (-2.9) suggests earnings manipulation is unlikely.",
-        "The strongest financial signals come from TSLA\u2019s robust liquidity and market position. The Altman Z-Score\u2019s high value underscores strong working capital, retained earnings, and profitability relative to its size, while the low bankruptcy probability reinforces confidence in its solvency. The Beneish M-Score further supports this, as key components like the *Days Sales in Receivables Index (DSRI)* and *Asset Quality Index (AQI)* show no red flags for aggressive accounting. Additionally, the Piotroski F-Score highlights positive net income, strong operating cash flow, and an improving current ratio, all of which point to solid operational health.",
-        "However, the analysis reveals notable weaknesses and conflicting signals. The Piotroski F-Score\u2019s \"Moderate\" rating stems from declines in return on assets (ROA), gross margins, and asset turnover, alongside increased leverage and share issuance\u2014trends that may raise concerns about efficiency and capital structure. The backtracked data also limits the timeliness of these insights, particularly for the Altman and Piotroski models, which rely on 2024 figures. While the Beneish M-Score is favorable, the *Sales Growth Index (SGI)* below 1 hints at stagnant revenue growth, and the *Sales, General & Administrative Expenses Index (SGAI)* above 1 suggests rising operational costs. These factors, combined with the disparity between the Altman Z-Score\u2019s optimism and the Piotroski F-Score\u2019s caution, warrant closer scrutiny of TSLA\u2019s operational execution and cost management."
-      ]
+      "llm_report_paragraphs": [],
+      "llm_report_markdown": ""
     },
     {
       "id": "googl",
@@ -858,10 +1381,10 @@
       "ticker": "GOOGL",
       "sector": "Communication Services",
       "fiscal_year": "FY2025",
-      "generated_at": "Aug 17, 2026",
+      "generated_at": "Dec 24, 2026",
       "business_overview": "Alphabet Inc. offers various products and platforms in the United States, Europe, the Middle East, Africa, the Asia-Pacific, Canada, and Latin America. It operates through Google Services, Google Cloud, and Other Bets segments. The Google Services segment provides products and services, including ads, Android, Chrome, devices, Gmail, Google Drive, Google Maps, Google Photos, Google Play, Search, and YouTube. It is also involved in the sale of apps and in-app purchases and digital content in Google Play and YouTube; and devices, as well as the provision of YouTube consumer subscription services, such as YouTube TV, YouTube Music and Premium, NFL Sunday Ticket, and Google One. The Google Cloud segment offers consumption-based fees and subscriptions for AI solutions, including AI infrastructure, Vertex AI platform, and Gemini enterprise. It also provides cybersecurity, and data and analytics services; Google Workspace that include cloud-based communication and collaboration tools for enterprises, such as Calendar, Gmail, Docs, Drive, and Meet; and other enterprise services. The Other Bets segment sells transportation and internet services. Alphabet Inc. was incorporated in 1998 and is headquartered in Mountain View, California.",
       "rule_based": {
-        "composite_confidence": 66,
+        "composite_confidence": 75,
         "confidence_label": "Medium",
         "metrics": [
           {
@@ -873,6 +1396,21 @@
             "name": "Altman Z-Score",
             "result": "0.00 (Unknown)",
             "flag": "warn"
+          },
+          {
+            "name": "DuPont ROE",
+            "result": "31.8% (Operational-Driven)",
+            "flag": "good"
+          },
+          {
+            "name": "ROIC vs WACC",
+            "result": "ROIC 36.3% vs WACC 10.7% (Spread +25.6%)",
+            "flag": "good"
+          },
+          {
+            "name": "Cash Quality",
+            "result": "Watch (FCF Conversion 55%)",
+            "flag": "neutral"
           },
           {
             "name": "Beneish M-Score",
@@ -888,46 +1426,89 @@
       },
       "agreement": {
         "status": "divergence",
-        "gap_points": 29,
-        "explanation": "Divergence driven by a 29-point gap between rule-based confidence (66%) and trained model confidence (95%). Analyst review is recommended.",
-        "next_step": "Examine cash flows and capex financing terms in detail."
+        "gap_points": 20,
+        "explanation": "Divergence detected: 20-point gap between rule-based confidence (75%) and trained model confidence (95%). The signals differ primarily due to differing sensitivity to balance sheet ratios. Analyst review is recommended.",
+        "next_step": "Perform line-item cash flow and debt covenant audit."
       },
-      "valuation_standing": "The financial analysis of Alphabet Inc. (GOOGL) presents a generally strong position, though with some nuances due to data limitations. The bankruptcy probability model estimates a low 5.2% risk for 2025, suggesting financial stability. The **Piotroski F-Score** (backtracked to 2024/2023 data) classifies the company as \"Strong\" with a score of 8 out of 9, indicating robust profitability, liquidity, and operational efficiency. Meanwhile, the **Beneish M-Score** (-2.64) signals that earnings manipulation is unlikely. However, the absence of an **Altman Z-Score** limits a full solvency assessment.",
-      "risk_factors": [
-        "The strongest financial signals come from the Piotroski analysis, which highlights consistent profitability (positive net income and operating cash flow), improving return on assets (ROA), and disciplined financial management (lower leverage and no new share issuance).",
-        "The company also shows healthy revenue growth (15% YoY in 2024) and strong gross margin expansion.",
-        "The Beneish M-Score\u2019s negative value further reinforces confidence in the quality of reported earnings, as key metrics like Days Sales in Receivables (DSRI) and Asset Quality (AQI) remain stable."
-      ],
-      "conclusion": "The strongest financial signals come from the Piotroski analysis, which highlights consistent profitability (positive net income and operating cash flow), improving return on assets (ROA), and disciplined financial management (lower leverage and no new share issuance). The company also shows healthy revenue growth (15% YoY in 2024) and strong gross margin expansion. The Beneish M-Score\u2019s negative value further reinforces confidence in the quality of reported earnings, as key metrics like Days Sales in Receivables (DSRI) and Asset Quality (AQI) remain stable.",
-      "raw_altman": {
-        "z_score": 0.0,
-        "classification": "Unknown",
-        "backtracked": false,
-        "data_note": ""
-      },
-      "raw_piotroski": {
-        "score": 8,
-        "classification": "Strong",
-        "signals": {
-          "positive_net_income": 1,
-          "positive_operating_cash_flow": 1,
-          "improving_roa": 1,
-          "cash_flow_greater_than_net_income": 1,
-          "lower_leverage": 1,
-          "improving_current_ratio": 0,
-          "no_new_shares": 1,
-          "improving_gross_margin": 1,
-          "improving_asset_turnover": 1
+      "valuation_standing": "ROIC spread (25.59%) and return metrics indicate standing.",
+      "conclusion": "Standing analysis complete.",
+      "raw_details": {
+        "altman": {},
+        "piotroski": {
+          "ticker": "GOOGL",
+          "requested_year": 2025,
+          "current_year": 2024,
+          "previous_year": 2023,
+          "backtracked": 1,
+          "data_note": "Requested year 2025, but complete data was unavailable. Calculation uses 2024 and 2023.",
+          "piotroski_score": 8,
+          "classification": "Strong",
+          "signals": {
+            "positive_net_income": 1,
+            "positive_operating_cash_flow": 1,
+            "improving_roa": 1,
+            "cash_flow_greater_than_net_income": 1,
+            "lower_leverage": 1,
+            "improving_current_ratio": 0,
+            "no_new_shares": 1,
+            "improving_gross_margin": 1,
+            "improving_asset_turnover": 1
+          },
+          "data": {
+            "ticker": {
+              "0": "GOOGL",
+              "1": "GOOGL"
+            },
+            "year": {
+              "0": 2024,
+              "1": 2023
+            },
+            "statement_date": {
+              "0": "2024-12-31T00:00:00",
+              "1": "2023-12-31T00:00:00"
+            },
+            "net_income": {
+              "0": 100118000000.0,
+              "1": 73795000000.0
+            },
+            "operating_cash_flow": {
+              "0": 125299000000.0,
+              "1": 101746000000.0
+            },
+            "total_assets": {
+              "0": 450256000000.0,
+              "1": 402392000000.0
+            },
+            "current_assets": {
+              "0": 163711000000.0,
+              "1": 171530000000.0
+            },
+            "current_liabilities": {
+              "0": 89122000000.0,
+              "1": 81814000000.0
+            },
+            "long_term_debt": {
+              "0": 10883000000.0,
+              "1": 11870000000.0
+            },
+            "gross_profit": {
+              "0": 203712000000.0,
+              "1": 174062000000.0
+            },
+            "total_revenue": {
+              "0": 350018000000.0,
+              "1": 307394000000.0
+            },
+            "shares_outstanding": {
+              "0": 12282999808.0,
+              "1": 12567600128.0
+            }
+          }
         },
-        "backtracked": true,
-        "data_note": "Requested year 2025, but complete data was unavailable. Calculation uses 2024 and 2023."
-      },
-      "raw_beneish": {
-        "score": -2.6449744590741866,
-        "interpretation": "Unlikely to be manipulating earnings",
-        "backtracked": false,
-        "data_note": "Calculation uses requested year 2025 and previous year 2024.",
-        "indices": {
+        "beneish": {
+          "ticker": "GOOGL",
+          "current_year": 2025,
+          "previous_year": 2024,
           "DSRI": 1.0439563902705515,
           "GMI": 0.9756609667576734,
           "AQI": 0.9456457039304034,
@@ -935,15 +1516,90 @@
           "DEPI": 1.0251980393817242,
           "SGAI": 1.0586040523595484,
           "LVGI": 1.1291517441192152,
-          "TATA": -0.054668299508971396
+          "TATA": -0.054668299508971396,
+          "M_score": -2.6449744590741866,
+          "interpretation": "Unlikely to be manipulating earnings",
+          "backtracked": 0,
+          "data_note": "Calculation uses requested year 2025 and previous year 2024.",
+          "data": {
+            "ticker": "GOOGL",
+            "year": 2024,
+            "statement_date": "2024-12-31T00:00:00",
+            "receivables": 52340000000.0,
+            "revenue": 350018000000.0,
+            "cogs": 146306000000.0,
+            "gross_profit": 203712000000.0,
+            "current_assets": 163711000000.0,
+            "total_assets": 450256000000.0,
+            "ppe": 184624000000.0,
+            "depreciation": 15311000000.0,
+            "operating_expenses": 91322000000.0,
+            "current_liabilities": 89122000000.0,
+            "long_term_debt": 10883000000.0,
+            "net_income": 100118000000.0,
+            "operating_cash_flow": 125299000000.0
+          }
+        },
+        "dupont": {
+          "ticker": "GOOGL",
+          "requested_year": 2025,
+          "year": 2025,
+          "backtracked": 0,
+          "data_note": "DuPont calculation uses requested year 2025.",
+          "profit_margin": 0.3280987796522654,
+          "asset_turnover": 0.6767157023321759,
+          "equity_multiplier": 1.4334966828410773,
+          "roe": 0.3182786895115167,
+          "primary_driver": "Operational-Driven",
+          "classification": "High Quality / Strong Return",
+          "trend": {
+            "previous_year": 2024,
+            "previous_profit_margin": 0.28603671811164,
+            "previous_asset_turnover": 0.7773755374720159,
+            "previous_equity_multiplier": 1.3850450960367167,
+            "previous_roe": 0.30797578472025694,
+            "roe_change": 0.010302904791259782
+          }
+        },
+        "cash_quality": {
+          "ticker": "GOOGL",
+          "requested_year": 2025,
+          "year": 2025,
+          "backtracked": 0,
+          "data_note": "Cash quality calculation uses requested year 2025.",
+          "operating_cash_flow": 164713000000.0,
+          "capital_expenditure": 91447000000.0,
+          "free_cash_flow": 73266000000.0,
+          "cash_conversion_ratio": 1.2462207762729818,
+          "fcf_conversion_ratio": 0.5543315427101461,
+          "fcf_trend": "Declining",
+          "conversion_level": "Moderate",
+          "overall_cash_quality": "Watch"
+        },
+        "roic_wacc": {
+          "ticker": "GOOGL",
+          "requested_year": 2025,
+          "year": 2025,
+          "backtracked": 0,
+          "data_note": "ROIC/WACC calculation uses requested year 2025.",
+          "nopat": 132782476042.96526,
+          "invested_capital": 365693000000.0,
+          "roic": 0.36309821638085843,
+          "beta": 1.197,
+          "risk_free_rate": 0.0425,
+          "market_risk_premium": 0.055,
+          "cost_of_equity": 0.10833500000000001,
+          "pre_tax_cost_of_debt": 0.02,
+          "after_tax_cost_of_debt": 0.016643370732751565,
+          "equity_weight": 0.9870870521738074,
+          "debt_weight": 0.012912947826192574,
+          "wacc": 0.10715099077517344,
+          "economic_spread": 0.255947225605685,
+          "value_creation": "Strong Value Creation"
         }
       },
-      "llm_report_paragraphs": [
-        "### **Financial Assessment of GOOGL (Requested Year: 2025)**",
-        "The financial analysis of Alphabet Inc. (GOOGL) presents a generally strong position, though with some nuances due to data limitations. The bankruptcy probability model estimates a low 5.2% risk for 2025, suggesting financial stability. The **Piotroski F-Score** (backtracked to 2024/2023 data) classifies the company as \"Strong\" with a score of 8 out of 9, indicating robust profitability, liquidity, and operational efficiency. Meanwhile, the **Beneish M-Score** (-2.64) signals that earnings manipulation is unlikely. However, the absence of an **Altman Z-Score** limits a full solvency assessment.",
-        "The strongest financial signals come from the Piotroski analysis, which highlights consistent profitability (positive net income and operating cash flow), improving return on assets (ROA), and disciplined financial management (lower leverage and no new share issuance). The company also shows healthy revenue growth (15% YoY in 2024) and strong gross margin expansion. The Beneish M-Score\u2019s negative value further reinforces confidence in the quality of reported earnings, as key metrics like Days Sales in Receivables (DSRI) and Asset Quality (AQI) remain stable.",
-        "Potential concerns include the **backtracked Piotroski data**, which relies on 2024/2023 figures rather than the requested 2025 year, introducing a slight lag in the assessment. The Piotroski score also flags a **declining current ratio** (current assets fell while liabilities rose), which could warrant monitoring for liquidity trends. Additionally, the bankruptcy model\u2019s reliance on 2025 projections (with some missing market value data) may not fully capture future volatility. While the overall outlook is positive, these minor inconsistencies suggest areas for continued observation."
-      ]
+      "llm_report_paragraphs": [],
+      "llm_report_markdown": ""
     },
     {
       "id": "amc",
@@ -951,7 +1607,7 @@
       "ticker": "AMC",
       "sector": "Communication Services",
       "fiscal_year": "FY2025",
-      "generated_at": "Aug 18, 2026",
+      "generated_at": "Dec 24, 2026",
       "business_overview": "AMC Entertainment Holdings, Inc. engages in the theatrical exhibition business in the United States and internationally. It owns, operates, or has interests in theatres. The company was founded in 1920 and is headquartered in Leawood, Kansas.",
       "rule_based": {
         "composite_confidence": 51,
@@ -974,7 +1630,7 @@
           },
           {
             "name": "ROIC vs WACC",
-            "result": "ROIC -1.3% vs WACC 11.9% (Spread -13.3%)",
+            "result": "ROIC -1.3% vs WACC 12.6% (Spread -13.9%)",
             "flag": "warn"
           },
           {
@@ -990,18 +1646,18 @@
         ]
       },
       "trained_model": {
-        "distress_probability": 12,
-        "model_confidence": 88,
-        "confidence_label": "High"
+        "distress_probability": 20,
+        "model_confidence": 80,
+        "confidence_label": "Med-High"
       },
       "agreement": {
         "status": "divergence",
-        "gap_points": 37,
-        "explanation": "Divergence detected: 37-point gap between rule-based confidence (51%) and trained model confidence (88%). The signals differ primarily due to spread pressure below cost of capital. Analyst review is recommended.",
+        "gap_points": 29,
+        "explanation": "Divergence detected: 29-point gap between rule-based confidence (51%) and trained model confidence (80%). The signals differ primarily due to spread pressure below cost of capital. Analyst review is recommended.",
         "next_step": "Perform line-item cash flow and debt covenant audit."
       },
-      "valuation_standing": "AMC\u2019s 2025 financial profile presents a mixed but concerning picture for PE/M&A screening, characterized by weak stability signals, value destruction, and divergent risk assessments. The supervised ML classifier assigns a **12.4% bankruptcy probability**, while the **Altman Z-Score (-1.11)** firmly places the company in the *Distress Zone*, underscoring acute financial stress. However, the **Beneish M-Score (-2.82)** suggests earnings manipulation is unlikely, and the **Piotroski F-Score (3/9, \"Weak\")** reflects operational fragility. The discrepancy between the ML model\u2019s moderate distress signal and the Altman Z-Score\u2019s severe classification warrants closer scrutiny, particularly around liquidity and leverage dynamics.",
-      "conclusion": "Core strengths are limited but notable. Despite a **negative net income (-$632M)** and **negative operating cash flow (-$120M)**, AMC\u2019s **DuPont ROE (33.4%)** appears strong, driven by an extreme **equity multiplier (-4.23x)**\u2014a red flag indicating heavy reliance on debt rather than organic profitability. The **gross margin improved (67% vs. 66.7% in 2024)**, and **asset turnover rose (0.60x vs. 0.56x)**, signaling modest operational efficiency gains. However, **ROIC (-1.3%)** significantly trails **WACC (11.9%)**, confirming the company is **destroying economic value**. Cash quality is also a concern, with **free cash flow (-$366M)** and a **declining FCF conversion ratio (57.9%)**, though the **cash conversion ratio (18.9%)** remains moderate.",
+      "valuation_standing": "ROIC spread (-13.93%) and return metrics indicate standing.",
+      "conclusion": "Standing analysis complete.",
       "raw_details": {
         "altman": {
           "ticker": "AMC",
@@ -1312,26 +1968,21 @@
           "nopat": -77183000.0,
           "invested_capital": 5817000000.0,
           "roic": -0.013268523293794052,
-          "beta": 2.216,
+          "beta": 2.197,
           "risk_free_rate": 0.0425,
           "market_risk_premium": 0.055,
-          "cost_of_equity": 0.16438000000000003,
+          "cost_of_equity": 0.163335,
           "pre_tax_cost_of_debt": 0.12,
           "after_tax_cost_of_debt": 0.0948,
-          "equity_weight": 0.35147839609510223,
-          "debt_weight": 0.6485216039048978,
-          "wacc": 0.11925586680029722,
-          "economic_spread": -0.13252439009409128,
+          "equity_weight": 0.4557485362412004,
+          "debt_weight": 0.5442514637587996,
+          "wacc": 0.12603472593129067,
+          "economic_spread": -0.13930324922508472,
           "value_creation": "Destroying Value"
         }
       },
-      "llm_report_paragraphs": [
-        "**Preliminary Standing Report: AMC (Fiscal Year 2025)**",
-        "AMC\u2019s 2025 financial profile presents a mixed but concerning picture for PE/M&A screening, characterized by weak stability signals, value destruction, and divergent risk assessments. The supervised ML classifier assigns a **12.4% bankruptcy probability**, while the **Altman Z-Score (-1.11)** firmly places the company in the *Distress Zone*, underscoring acute financial stress. However, the **Beneish M-Score (-2.82)** suggests earnings manipulation is unlikely, and the **Piotroski F-Score (3/9, \"Weak\")** reflects operational fragility. The discrepancy between the ML model\u2019s moderate distress signal and the Altman Z-Score\u2019s severe classification warrants closer scrutiny, particularly around liquidity and leverage dynamics.",
-        "Core strengths are limited but notable. Despite a **negative net income (-$632M)** and **negative operating cash flow (-$120M)**, AMC\u2019s **DuPont ROE (33.4%)** appears strong, driven by an extreme **equity multiplier (-4.23x)**\u2014a red flag indicating heavy reliance on debt rather than organic profitability. The **gross margin improved (67% vs. 66.7% in 2024)**, and **asset turnover rose (0.60x vs. 0.56x)**, signaling modest operational efficiency gains. However, **ROIC (-1.3%)** significantly trails **WACC (11.9%)**, confirming the company is **destroying economic value**. Cash quality is also a concern, with **free cash flow (-$366M)** and a **declining FCF conversion ratio (57.9%)**, though the **cash conversion ratio (18.9%)** remains moderate.",
-        "Key risks dominate the outlook. **Leverage is elevated**, with **total liabilities ($9.9B) exceeding assets ($8.0B)** and **retained earnings deeply negative (-$9.0B)**. The **Piotroski F-Score flags deteriorating liquidity (current ratio decline)**, rising shares outstanding, and persistent losses. While the **Beneish M-Score alleviates earnings manipulation concerns**, the **Altman Z-Score\u2019s distress classification** and **negative economic spread** highlight solvency risks. Further due diligence should prioritize **debt sustainability, cost restructuring, and revenue resilience**, particularly given the divergence between the ML model and rule-based scores. The **market value ($800M)** may reflect distressed-asset potential, but operational turnaround viability remains uncertain."
-      ],
-      "llm_report_markdown": "**Preliminary Standing Report: AMC (Fiscal Year 2025)**\n\nAMC\u2019s 2025 financial profile presents a mixed but concerning picture for PE/M&A screening, characterized by weak stability signals, value destruction, and divergent risk assessments. The supervised ML classifier assigns a **12.4% bankruptcy probability**, while the **Altman Z-Score (-1.11)** firmly places the company in the *Distress Zone*, underscoring acute financial stress. However, the **Beneish M-Score (-2.82)** suggests earnings manipulation is unlikely, and the **Piotroski F-Score (3/9, \"Weak\")** reflects operational fragility. The discrepancy between the ML model\u2019s moderate distress signal and the Altman Z-Score\u2019s severe classification warrants closer scrutiny, particularly around liquidity and leverage dynamics.\n\nCore strengths are limited but notable. Despite a **negative net income (-$632M)** and **negative operating cash flow (-$120M)**, AMC\u2019s **DuPont ROE (33.4%)** appears strong, driven by an extreme **equity multiplier (-4.23x)**\u2014a red flag indicating heavy reliance on debt rather than organic profitability. The **gross margin improved (67% vs. 66.7% in 2024)**, and **asset turnover rose (0.60x vs. 0.56x)**, signaling modest operational efficiency gains. However, **ROIC (-1.3%)** significantly trails **WACC (11.9%)**, confirming the company is **destroying economic value**. Cash quality is also a concern, with **free cash flow (-$366M)** and a **declining FCF conversion ratio (57.9%)**, though the **cash conversion ratio (18.9%)** remains moderate.\n\nKey risks dominate the outlook. **Leverage is elevated**, with **total liabilities ($9.9B) exceeding assets ($8.0B)** and **retained earnings deeply negative (-$9.0B)**. The **Piotroski F-Score flags deteriorating liquidity (current ratio decline)**, rising shares outstanding, and persistent losses. While the **Beneish M-Score alleviates earnings manipulation concerns**, the **Altman Z-Score\u2019s distress classification** and **negative economic spread** highlight solvency risks. Further due diligence should prioritize **debt sustainability, cost restructuring, and revenue resilience**, particularly given the divergence between the ML model and rule-based scores. The **market value ($800M)** may reflect distressed-asset potential, but operational turnaround viability remains uncertain."
+      "llm_report_paragraphs": [],
+      "llm_report_markdown": ""
     },
     {
       "id": "meta",
@@ -1339,10 +1990,10 @@
       "ticker": "META",
       "sector": "Communication Services",
       "fiscal_year": "FY2025",
-      "generated_at": "Aug 17, 2026",
+      "generated_at": "Dec 24, 2026",
       "business_overview": "Meta Platforms, Inc. engages in the development of products that enable people to connect and share with friends and family through mobile devices, personal computers, virtual reality (VR) headsets, and AI glasses in the United States, Canada, Europe, Asia-Pacific, and internationally. It operates through two segments, Family of Apps (FoA) and Reality Labs (RL). The FoA segment offers Facebook, which enables people to build community through feed, reels, stories, groups, marketplace, and other; Instagram that brings people closer through Instagram feed, stories, reels, live, and messaging; Messenger, a messaging application for people to connect with friends, family, communities, and businesses across platforms and devices through text, audio, and video calls; Meta AI, an assistant that's available across apps, as a stand-alone app, on AI glasses, and on the web; Threads, an application for text-based updates and public conversations; and WhatsApp, a messaging application that is used by people and businesses to communicate and transact. The RL segment provides virtual and augmented reality products, including consumer hardware, software, and content that help people feel connected, as well as Meta Quest devices that enable social experiences across gaming, fitness, entertainment, and more. The segment also includes wearables such as AI glasses like Ray Ban Meta and Oakley Meta glasses; and the Meta Ray Ban Display, which combines AI glasses with an integrated lens display and the Meta Neural Band, a wrist worn device using electromyography that lets people control their AI glasses through neuromuscular signals. Meta Platforms, Inc. has a collaboration with Microsoft Corporation, NVIDIA Corporation, Advanced Micro Devices, Inc., Broadcom Inc., and OpenAI, L.L.C. The company was formerly known as Facebook, Inc. and changed its name to Meta Platforms, Inc. in October 2021. The company was incorporated in 2004 and is headquartered in Menlo Park, California.",
       "rule_based": {
-        "composite_confidence": 66,
+        "composite_confidence": 75,
         "confidence_label": "Medium",
         "metrics": [
           {
@@ -1354,6 +2005,21 @@
             "name": "Altman Z-Score",
             "result": "0.00 (Unknown)",
             "flag": "warn"
+          },
+          {
+            "name": "DuPont ROE",
+            "result": "27.8% (Stable Operating Base)",
+            "flag": "good"
+          },
+          {
+            "name": "ROIC vs WACC",
+            "result": "ROIC 25.3% vs WACC 10.9% (Spread +14.4%)",
+            "flag": "good"
+          },
+          {
+            "name": "Cash Quality",
+            "result": "Watch (FCF Conversion 76%)",
+            "flag": "neutral"
           },
           {
             "name": "Beneish M-Score",
@@ -1369,46 +2035,89 @@
       },
       "agreement": {
         "status": "divergence",
-        "gap_points": 29,
-        "explanation": "Divergence driven by a 29-point gap between rule-based confidence (66%) and trained model confidence (95%). Analyst review is recommended.",
-        "next_step": "Examine cash flows and capex financing terms in detail."
+        "gap_points": 20,
+        "explanation": "Divergence detected: 20-point gap between rule-based confidence (75%) and trained model confidence (95%). The signals differ primarily due to differing sensitivity to balance sheet ratios. Analyst review is recommended.",
+        "next_step": "Perform line-item cash flow and debt covenant audit."
       },
-      "valuation_standing": "META\u2019s financial profile appears robust overall, with multiple models signaling strength, though some limitations in data availability warrant caution. The bankruptcy probability for 2025 is low at **5.3%**, suggesting minimal near-term distress risk based on the model\u2019s inputs. The **Piotroski F-Score of 8 (Strong)**\u2014calculated using backtracked 2024 and 2023 data due to unavailable 2025 figures\u2014reinforces this view, while the **Beneish M-Score of -3.03** indicates earnings manipulation is unlikely. However, the absence of an Altman Z-Score limits a fuller solvency assessment.",
-      "risk_factors": [
-        "The strongest signals come from **profitability and operational efficiency**.",
-        "META\u2019s net income surged **60% year-over-year** (2023 to 2024), with operating cash flow growing even faster (**28%**) and exceeding net income, a sign of high-quality earnings.",
-        "The company also improved its **gross margin (79% to 82%)** and **asset turnover**, while maintaining a **healthy current ratio (3."
-      ],
-      "conclusion": "The strongest signals come from **profitability and operational efficiency**. META\u2019s net income surged **60% year-over-year** (2023 to 2024), with operating cash flow growing even faster (**28%**) and exceeding net income, a sign of high-quality earnings. The company also improved its **gross margin (79% to 82%)** and **asset turnover**, while maintaining a **healthy current ratio (3.0)**. The Piotroski model\u2019s \"no new shares\" signal suggests disciplined capital management, and the Beneish model\u2019s **negative TATA (-0.15)** implies conservative accounting practices.",
-      "raw_altman": {
-        "z_score": 0.0,
-        "classification": "Unknown",
-        "backtracked": false,
-        "data_note": ""
-      },
-      "raw_piotroski": {
-        "score": 8,
-        "classification": "Strong",
-        "signals": {
-          "positive_net_income": 1,
-          "positive_operating_cash_flow": 1,
-          "improving_roa": 1,
-          "cash_flow_greater_than_net_income": 1,
-          "lower_leverage": 0,
-          "improving_current_ratio": 1,
-          "no_new_shares": 1,
-          "improving_gross_margin": 1,
-          "improving_asset_turnover": 1
+      "valuation_standing": "ROIC spread (14.39%) and return metrics indicate standing.",
+      "conclusion": "Standing analysis complete.",
+      "raw_details": {
+        "altman": {},
+        "piotroski": {
+          "ticker": "META",
+          "requested_year": 2025,
+          "current_year": 2024,
+          "previous_year": 2023,
+          "backtracked": 1,
+          "data_note": "Requested year 2025, but complete data was unavailable. Calculation uses 2024 and 2023.",
+          "piotroski_score": 8,
+          "classification": "Strong",
+          "signals": {
+            "positive_net_income": 1,
+            "positive_operating_cash_flow": 1,
+            "improving_roa": 1,
+            "cash_flow_greater_than_net_income": 1,
+            "lower_leverage": 0,
+            "improving_current_ratio": 1,
+            "no_new_shares": 1,
+            "improving_gross_margin": 1,
+            "improving_asset_turnover": 1
+          },
+          "data": {
+            "ticker": {
+              "0": "META",
+              "1": "META"
+            },
+            "year": {
+              "0": 2024,
+              "1": 2023
+            },
+            "statement_date": {
+              "0": "2024-12-31T00:00:00",
+              "1": "2023-12-31T00:00:00"
+            },
+            "net_income": {
+              "0": 62360000000.0,
+              "1": 39098000000.0
+            },
+            "operating_cash_flow": {
+              "0": 91328000000.0,
+              "1": 71113000000.0
+            },
+            "total_assets": {
+              "0": 276054000000.0,
+              "1": 229623000000.0
+            },
+            "current_assets": {
+              "0": 100045000000.0,
+              "1": 85365000000.0
+            },
+            "current_liabilities": {
+              "0": 33596000000.0,
+              "1": 31960000000.0
+            },
+            "long_term_debt": {
+              "0": 28826000000.0,
+              "1": 18385000000.0
+            },
+            "gross_profit": {
+              "0": 134340000000.0,
+              "1": 108943000000.0
+            },
+            "total_revenue": {
+              "0": 164501000000.0,
+              "1": 134902000000.0
+            },
+            "shares_outstanding": {
+              "0": 2524489984.0,
+              "1": 2569860096.0
+            }
+          }
         },
-        "backtracked": true,
-        "data_note": "Requested year 2025, but complete data was unavailable. Calculation uses 2024 and 2023."
-      },
-      "raw_beneish": {
-        "score": -3.030185189326385,
-        "interpretation": "Unlikely to be manipulating earnings",
-        "backtracked": false,
-        "data_note": "Calculation uses requested year 2025 and previous year 2024.",
-        "indices": {
+        "beneish": {
+          "ticker": "META",
+          "current_year": 2025,
+          "previous_year": 2024,
           "DSRI": 0.9522150501602621,
           "GMI": 0.9959233181335387,
           "AQI": 1.1480709585517568,
@@ -1416,32 +2125,107 @@
           "DEPI": 1.1816825436390237,
           "SGAI": 1.027158514568599,
           "LVGI": 1.2152398240345497,
-          "TATA": -0.1511989749222039
+          "TATA": -0.1511989749222039,
+          "M_score": -3.030185189326385,
+          "interpretation": "Unlikely to be manipulating earnings",
+          "backtracked": 0,
+          "data_note": "Calculation uses requested year 2025 and previous year 2024.",
+          "data": {
+            "ticker": "META",
+            "year": 2024,
+            "statement_date": "2024-12-31T00:00:00",
+            "receivables": 16994000000.0,
+            "revenue": 164501000000.0,
+            "cogs": 30161000000.0,
+            "gross_profit": 134340000000.0,
+            "current_assets": 100045000000.0,
+            "total_assets": 276054000000.0,
+            "ppe": 136268000000.0,
+            "depreciation": 15498000000.0,
+            "operating_expenses": 64960000000.0,
+            "current_liabilities": 33596000000.0,
+            "long_term_debt": 28826000000.0,
+            "net_income": 62360000000.0,
+            "operating_cash_flow": 91328000000.0
+          }
+        },
+        "dupont": {
+          "ticker": "META",
+          "requested_year": 2025,
+          "year": 2025,
+          "backtracked": 0,
+          "data_note": "DuPont calculation uses requested year 2025.",
+          "profit_margin": 0.3008369574952977,
+          "asset_turnover": 0.5490559284849776,
+          "equity_multiplier": 1.684846001942525,
+          "roe": 0.2782966539773433,
+          "primary_driver": "Stable Operating Base",
+          "classification": "High Quality / Strong Return",
+          "trend": {
+            "previous_year": 2024,
+            "previous_profit_margin": 0.3790858414234564,
+            "previous_asset_turnover": 0.5959015265129286,
+            "previous_equity_multiplier": 1.5114900047635473,
+            "previous_roe": 0.34144231453648494,
+            "roe_change": -0.06314566055914161
+          }
+        },
+        "cash_quality": {
+          "ticker": "META",
+          "requested_year": 2025,
+          "year": 2025,
+          "backtracked": 0,
+          "data_note": "Cash quality calculation uses requested year 2025.",
+          "operating_cash_flow": 115800000000.0,
+          "capital_expenditure": 69691000000.0,
+          "free_cash_flow": 46109000000.0,
+          "cash_conversion_ratio": 1.915379271560422,
+          "fcf_conversion_ratio": 0.7626616824903238,
+          "fcf_trend": "Declining",
+          "conversion_level": "Moderate",
+          "overall_cash_quality": "Watch"
+        },
+        "roic_wacc": {
+          "ticker": "META",
+          "requested_year": 2025,
+          "year": 2025,
+          "backtracked": 0,
+          "data_note": "ROIC/WACC calculation uses requested year 2025.",
+          "nopat": 61277643089.885025,
+          "invested_capital": 242593000000.0,
+          "roic": 0.2525944404409238,
+          "beta": 1.258,
+          "risk_free_rate": 0.0425,
+          "market_risk_premium": 0.055,
+          "cost_of_equity": 0.11169000000000001,
+          "pre_tax_cost_of_debt": 0.02,
+          "after_tax_cost_of_debt": 0.014071126006609877,
+          "equity_weight": 0.969489379842793,
+          "debt_weight": 0.030510620157206948,
+          "wacc": 0.10871158761541344,
+          "economic_spread": 0.14388285282551033,
+          "value_creation": "Strong Value Creation"
         }
       },
-      "llm_report_paragraphs": [
-        "### **Financial Assessment of META (Requested Year: 2025)**",
-        "META\u2019s financial profile appears robust overall, with multiple models signaling strength, though some limitations in data availability warrant caution. The bankruptcy probability for 2025 is low at **5.3%**, suggesting minimal near-term distress risk based on the model\u2019s inputs. The **Piotroski F-Score of 8 (Strong)**\u2014calculated using backtracked 2024 and 2023 data due to unavailable 2025 figures\u2014reinforces this view, while the **Beneish M-Score of -3.03** indicates earnings manipulation is unlikely. However, the absence of an Altman Z-Score limits a fuller solvency assessment.",
-        "The strongest signals come from **profitability and operational efficiency**. META\u2019s net income surged **60% year-over-year** (2023 to 2024), with operating cash flow growing even faster (**28%**) and exceeding net income, a sign of high-quality earnings. The company also improved its **gross margin (79% to 82%)** and **asset turnover**, while maintaining a **healthy current ratio (3.0)**. The Piotroski model\u2019s \"no new shares\" signal suggests disciplined capital management, and the Beneish model\u2019s **negative TATA (-0.15)** implies conservative accounting practices.",
-        "Potential concerns include **rising leverage**\u2014long-term debt increased **57%** from 2023 to 2024\u2014though this may reflect strategic investments rather than distress. The Beneish model\u2019s **AQI (1.15) and LVGI (1.22)** hint at slightly higher asset quality risk and leverage, respectively, though neither breaches alarming thresholds. The backtracked Piotroski data (using 2024 instead of 2025) means recent trends may not be fully captured, and the lack of market value data in the bankruptcy model\u2019s 2025 input could affect its precision. Overall, the indicators align toward financial health, but monitoring debt levels and operational sustainability remains prudent."
-      ]
+      "llm_report_paragraphs": [],
+      "llm_report_markdown": ""
     },
     {
       "id": "v",
       "name": "Visa Inc.",
       "ticker": "V",
       "sector": "Financial Services",
-      "fiscal_year": "FY2025",
-      "generated_at": "Aug 18, 2026",
-      "business_overview": "Visa Inc. operates as a payment technology company in the United States and internationally. The company operates VisaNet, a transaction processing network that enables authorization, clearing, and settlement of payment transactions. It also offers credit, debit, and prepaid card products; tap to pay, tokenization, and click to pay services; Visa Direct, a platform which facilitates money movement, enabling clients to collect, hold, convert, and send funds across its network; and issuing solutions, such as airport lounge access, dining reservations, shopping experiences, event tickets, and seller offers. In addition, the company provides acceptance solutions, an omnichannel payment integration with e-commerce platforms; risk detection and prevention solutions; and advisory and other services comprising consulting practice, proprietary analytics models, data scientists and economists, marketing services, and managed services. It provides its services under the Visa, Visa Electron, V PAY, Interlink, and PLUS brands. The company serves consumers, sellers, financial institutions, and government entities. Visa Inc. was founded in 1958 and is headquartered in San Francisco, California.",
+      "fiscal_year": "FY2026",
+      "generated_at": "Dec 24, 2026",
+      "business_overview": "Visa Inc. operates as a payments technology company in the United States and internationally. It operates VisaNet, a transaction processing network that enables authorization, clearing, and settlement of payment transactions. The company also offers credit, debit, and prepaid card products; tap to pay, tokenization, and click to pay services; Visa Direct, a platform which facilitates money movement, enabling clients to collect, hold, convert, and send funds across its network; and issuing solutions, such as airport lounge access, dining reservations, shopping experiences, event tickets, and seller offers. In addition, it provides acceptance solutions, an omnichannel payment integration with e-commerce platforms; risk detection and prevention solutions; and advisory and other services comprising consulting practice, proprietary analytics models, data scientists and economists, marketing services, and managed services. The company provides its services under the Visa, Visa Electron, V PAY, Interlink, and PLUS brands. It serves consumers, sellers, financial institutions, and government entities. Visa Inc. was founded in 1958 and is headquartered in San Francisco, California.",
       "rule_based": {
-        "composite_confidence": 76,
+        "composite_confidence": 73,
         "confidence_label": "Medium",
         "metrics": [
           {
             "name": "Piotroski F-Score",
-            "result": "6 / 9 (Moderate)",
-            "flag": "neutral"
+            "result": "7 / 9 (Strong)",
+            "flag": "good"
           },
           {
             "name": "Altman Z-Score",
@@ -1450,59 +2234,59 @@
           },
           {
             "name": "DuPont ROE",
-            "result": "52.9% (Stable Operating Base)",
+            "result": "65.1% (Operational-Driven)",
             "flag": "good"
           },
           {
             "name": "ROIC vs WACC",
-            "result": "ROIC 49.0% vs WACC 8.3% (Spread +40.7%)",
+            "result": "ROIC 49.6% vs WACC 8.4% (Spread +41.2%)",
             "flag": "good"
           },
           {
             "name": "Cash Quality",
-            "result": "Strong (FCF Conversion 108%)",
-            "flag": "good"
+            "result": "Watch (FCF Conversion 94%)",
+            "flag": "neutral"
           },
           {
             "name": "Beneish M-Score",
-            "result": "-2.64 (Unlikely to be manipulating earnings)",
+            "result": "-2.62 (Unlikely to be manipulating earnings)",
             "flag": "good"
           }
         ]
       },
       "trained_model": {
-        "distress_probability": 3,
-        "model_confidence": 97,
+        "distress_probability": 4,
+        "model_confidence": 96,
         "confidence_label": "High"
       },
       "agreement": {
         "status": "divergence",
-        "gap_points": 21,
-        "explanation": "Divergence detected: 21-point gap between rule-based confidence (76%) and trained model confidence (97%). The signals differ primarily due to differing sensitivity to balance sheet ratios. Analyst review is recommended.",
+        "gap_points": 23,
+        "explanation": "Divergence detected: 23-point gap between rule-based confidence (73%) and trained model confidence (96%). The signals differ primarily due to differing sensitivity to balance sheet ratios. Analyst review is recommended.",
         "next_step": "Perform line-item cash flow and debt covenant audit."
       },
-      "valuation_standing": "Company V demonstrates a stable and value-accretive financial profile for 2025, supported by strong profitability, robust cash generation, and consistent returns above its cost of capital. The supervised ML classifier assigns a low bankruptcy probability of 3.3%, while the Piotroski F-Score of 6 (\"Moderate\") reflects solid fundamentals, including positive net income, strong operating cash flow, and disciplined leverage management. Notably, the DuPont ROE breakdown reveals a high-quality return (52.9%), driven by a stable operating base and efficient asset utilization, though profit margins have slightly declined year-over-year. Cash conversion metrics are particularly strong, with a cash conversion ratio of 115% and free cash flow (FCF) conversion of 108%, underscoring the company\u2019s ability to translate revenue into liquidity.",
-      "conclusion": "Core strengths include exceptional value creation, with a return on invested capital (ROIC) of 49.0% significantly outpacing its weighted average cost of capital (WACC) of 8.3%, yielding an economic spread of 40.7%. This spread, classified as \"Strong Value Creation,\" highlights efficient capital deployment. Operating cash flow of $23.1 billion and FCF of $21.6 billion further reinforce financial resilience, while the Beneish M-Score of -2.64 signals no red flags for earnings manipulation. The company\u2019s moderate leverage (equity multiplier of 2.63) and improving asset turnover (up from 0.38 in 2024 to 0.40 in 2025) suggest balanced growth without overreliance on debt.",
+      "valuation_standing": "ROIC spread (41.22%) and return metrics indicate standing.",
+      "conclusion": "Standing analysis complete.",
       "raw_details": {
         "altman": {},
         "piotroski": {
           "ticker": "V",
-          "requested_year": 2025,
-          "current_year": 2025,
-          "previous_year": 2024,
+          "requested_year": 2026,
+          "current_year": 2026,
+          "previous_year": 2025,
           "backtracked": 0,
-          "data_note": "Calculation uses requested year 2025 and previous year 2024.",
-          "piotroski_score": 6,
-          "classification": "Moderate",
+          "data_note": "Calculation uses requested year 2026 and previous year 2025.",
+          "piotroski_score": 7,
+          "classification": "Strong",
           "signals": {
             "positive_net_income": 1,
             "positive_operating_cash_flow": 1,
-            "improving_roa": 0,
+            "improving_roa": 1,
             "cash_flow_greater_than_net_income": 1,
-            "lower_leverage": 1,
+            "lower_leverage": 0,
             "improving_current_ratio": 0,
             "no_new_shares": 1,
-            "improving_gross_margin": 0,
+            "improving_gross_margin": 1,
             "improving_asset_turnover": 1
           },
           "data": {
@@ -1511,151 +2295,146 @@
               "1": "V"
             },
             "year": {
-              "0": 2025,
-              "1": 2024
+              "0": 2026,
+              "1": 2025
             },
             "statement_date": {
-              "0": "2025-09-30T00:00:00",
-              "1": "2024-09-30T00:00:00"
+              "0": "2026-09-30T00:00:00",
+              "1": "2025-09-30T00:00:00"
             },
             "net_income": {
-              "0": 20058000000.0,
-              "1": 19743000000.0
+              "0": 23504000000.0,
+              "1": 20058000000.0
             },
             "operating_cash_flow": {
-              "0": 23059000000.0,
-              "1": 19950000000.0
+              "0": 23728000000.0,
+              "1": 23059000000.0
             },
             "total_assets": {
-              "0": 99627000000.0,
-              "1": 94511000000.0
+              "0": 94360000000.0,
+              "1": 99627000000.0
             },
             "current_assets": {
-              "0": 37766000000.0,
-              "1": 34033000000.0
+              "0": 30486000000.0,
+              "1": 37766000000.0
             },
             "current_liabilities": {
-              "0": 35048000000.0,
-              "1": 26517000000.0
+              "0": 31588000000.0,
+              "1": 35048000000.0
             },
             "long_term_debt": {
-              "0": 19602000000.0,
-              "1": 20836000000.0
+              "0": 19355000000.0,
+              "1": 19602000000.0
             },
             "gross_profit": {
-              "0": 32145000000.0,
-              "1": 28884000000.0
+              "0": 36903000000.0,
+              "1": 32145000000.0
             },
             "total_revenue": {
-              "0": 40000000000.0,
-              "1": 35926000000.0
+              "0": 45903000000.0,
+              "1": 40000000000.0
             },
             "shares_outstanding": {
-              "0": 1925022247.0,
-              "1": 1947440000.0
+              "0": 1877355259.0,
+              "1": 1925022247.0
             }
           }
         },
         "beneish": {
           "ticker": "V",
-          "current_year": 2025,
-          "previous_year": 2024,
-          "DSRI": 0.9368159016393443,
-          "GMI": 1.0004491786130918,
-          "AQI": 0.9649074634718564,
-          "SGI": 1.113399766186049,
-          "DEPI": 0.9518698243222267,
-          "SGAI": 1.0399337787445617,
-          "LVGI": 1.0948332369807594,
-          "TATA": -0.03012235638933221,
-          "M_score": -2.635273551688907,
+          "current_year": 2026,
+          "previous_year": 2025,
+          "DSRI": 0.6881187692995812,
+          "GMI": 0.9996151634013495,
+          "AQI": 1.0774933339708819,
+          "SGI": 1.147575,
+          "DEPI": 1.0310149177610608,
+          "SGAI": 1.0959187445710539,
+          "LVGI": 0.9842002501951802,
+          "TATA": -0.002373887240356083,
+          "M_score": -2.623061927779385,
           "interpretation": "Unlikely to be manipulating earnings",
           "backtracked": 0,
-          "data_note": "Calculation uses requested year 2025 and previous year 2024.",
+          "data_note": "Calculation uses requested year 2026 and previous year 2025.",
           "data": {
             "ticker": "V",
-            "year": 2024,
-            "statement_date": "2024-09-30T00:00:00",
-            "receivables": 7015000000.0,
-            "revenue": 35926000000.0,
-            "cogs": 7042000000.0,
-            "gross_profit": 28884000000.0,
-            "current_assets": 34033000000.0,
-            "total_assets": 94511000000.0,
-            "ppe": 3824000000.0,
-            "depreciation": 1034000000.0,
-            "operating_expenses": 4827000000.0,
-            "current_liabilities": 26517000000.0,
-            "long_term_debt": 20836000000.0,
-            "net_income": 19743000000.0,
-            "operating_cash_flow": 19950000000.0
+            "year": 2025,
+            "statement_date": "2025-09-30T00:00:00",
+            "receivables": 7317000000.0,
+            "revenue": 40000000000.0,
+            "cogs": 7855000000.0,
+            "gross_profit": 32145000000.0,
+            "current_assets": 37766000000.0,
+            "total_assets": 99627000000.0,
+            "ppe": 4236000000.0,
+            "depreciation": 1220000000.0,
+            "operating_expenses": 5589000000.0,
+            "current_liabilities": 35048000000.0,
+            "long_term_debt": 19602000000.0,
+            "net_income": 20058000000.0,
+            "operating_cash_flow": 23059000000.0
           }
         },
         "dupont": {
           "ticker": "V",
-          "requested_year": 2025,
-          "year": 2025,
+          "requested_year": 2026,
+          "year": 2026,
           "backtracked": 0,
-          "data_note": "DuPont calculation uses requested year 2025.",
-          "profit_margin": 0.50145,
-          "asset_turnover": 0.4014975859957642,
-          "equity_multiplier": 2.628056662006384,
-          "roe": 0.5291091825160251,
-          "primary_driver": "Stable Operating Base",
+          "data_note": "DuPont calculation uses requested year 2026.",
+          "profit_margin": 0.5120362503540073,
+          "asset_turnover": 0.48646672318779144,
+          "equity_multiplier": 2.613054194012905,
+          "roe": 0.6508820027138545,
+          "primary_driver": "Operational-Driven",
           "classification": "High Quality / Strong Return",
           "trend": {
-            "previous_year": 2024,
-            "previous_profit_margin": 0.5495462895952792,
-            "previous_asset_turnover": 0.3801250648072711,
-            "previous_equity_multiplier": 2.4148759485908475,
-            "previous_roe": 0.504458696374275,
-            "roe_change": 0.02465048614175014
+            "previous_year": 2025,
+            "previous_profit_margin": 0.50145,
+            "previous_asset_turnover": 0.4014975859957642,
+            "previous_equity_multiplier": 2.628056662006384,
+            "previous_roe": 0.5291091825160251,
+            "roe_change": 0.12177282019782942
           }
         },
         "cash_quality": {
           "ticker": "V",
-          "requested_year": 2025,
-          "year": 2025,
+          "requested_year": 2026,
+          "year": 2026,
           "backtracked": 0,
-          "data_note": "Cash quality calculation uses requested year 2025.",
-          "operating_cash_flow": 23059000000.0,
-          "capital_expenditure": 1482000000.0,
-          "free_cash_flow": 21577000000.0,
-          "cash_conversion_ratio": 1.1496161132715126,
-          "fcf_conversion_ratio": 1.0757303818925117,
-          "fcf_trend": "Improving",
+          "data_note": "Cash quality calculation uses requested year 2026.",
+          "operating_cash_flow": 23728000000.0,
+          "capital_expenditure": 1671000000.0,
+          "free_cash_flow": 22057000000.0,
+          "cash_conversion_ratio": 1.0095302927161334,
+          "fcf_conversion_ratio": 0.9384360108917631,
+          "fcf_trend": "Declining",
           "conversion_level": "Strong",
-          "overall_cash_quality": "Strong"
+          "overall_cash_quality": "Watch"
         },
         "roic_wacc": {
           "ticker": "V",
-          "requested_year": 2025,
-          "year": 2025,
+          "requested_year": 2026,
+          "year": 2026,
           "backtracked": 0,
-          "data_note": "ROIC/WACC calculation uses requested year 2025.",
-          "nopat": 22326184618.939423,
-          "invested_capital": 45582000000.0,
-          "roic": 0.48980265497212544,
-          "beta": 0.759,
+          "data_note": "ROIC/WACC calculation uses requested year 2026.",
+          "nopat": 24138180472.003704,
+          "invested_capital": 48689000000.0,
+          "roic": 0.495762502249044,
+          "beta": 0.768,
           "risk_free_rate": 0.0425,
           "market_risk_premium": 0.055,
-          "cost_of_equity": 0.084245,
-          "pre_tax_cost_of_debt": 0.030047954290378532,
-          "after_tax_cost_of_debt": 0.02526194362511086,
-          "equity_weight": 0.9715737233631258,
-          "debt_weight": 0.028426276636874283,
-          "wacc": 0.08256833132259905,
-          "economic_spread": 0.4072343236495264,
+          "cost_of_equity": 0.08474000000000001,
+          "pre_tax_cost_of_debt": 0.03916300697494188,
+          "after_tax_cost_of_debt": 0.03276571800587456,
+          "equity_weight": 0.9769874694290325,
+          "debt_weight": 0.023012530570967523,
+          "wacc": 0.08354394024670611,
+          "economic_spread": 0.41221856200233786,
           "value_creation": "Strong Value Creation"
         }
       },
-      "llm_report_paragraphs": [
-        "**Preliminary Standing Report: Company V (Fiscal Year 2025)**",
-        "Company V demonstrates a stable and value-accretive financial profile for 2025, supported by strong profitability, robust cash generation, and consistent returns above its cost of capital. The supervised ML classifier assigns a low bankruptcy probability of 3.3%, while the Piotroski F-Score of 6 (\"Moderate\") reflects solid fundamentals, including positive net income, strong operating cash flow, and disciplined leverage management. Notably, the DuPont ROE breakdown reveals a high-quality return (52.9%), driven by a stable operating base and efficient asset utilization, though profit margins have slightly declined year-over-year. Cash conversion metrics are particularly strong, with a cash conversion ratio of 115% and free cash flow (FCF) conversion of 108%, underscoring the company\u2019s ability to translate revenue into liquidity.",
-        "Core strengths include exceptional value creation, with a return on invested capital (ROIC) of 49.0% significantly outpacing its weighted average cost of capital (WACC) of 8.3%, yielding an economic spread of 40.7%. This spread, classified as \"Strong Value Creation,\" highlights efficient capital deployment. Operating cash flow of $23.1 billion and FCF of $21.6 billion further reinforce financial resilience, while the Beneish M-Score of -2.64 signals no red flags for earnings manipulation. The company\u2019s moderate leverage (equity multiplier of 2.63) and improving asset turnover (up from 0.38 in 2024 to 0.40 in 2025) suggest balanced growth without overreliance on debt.",
-        "However, areas for deeper due diligence emerge. The Piotroski F-Score\u2019s \"Moderate\" classification stems from stagnant gross margins and a deteriorating current ratio, despite lower long-term debt. The slight decline in ROE (from 50.4% in 2024) and profit margin (from 55.0% to 50.1%) warrants scrutiny of cost pressures or pricing power erosion. While the ML model and rule-based scores align on stability, the absence of an Altman Z-Score limits stress-testing of solvency under adverse scenarios. Additionally, the 11.4% revenue growth outpaced gross profit expansion, indicating potential margin compression. Further investigation into working capital efficiency, capex sustainability, and competitive positioning is recommended to contextualize these trends."
-      ],
-      "llm_report_markdown": "**Preliminary Standing Report: Company V (Fiscal Year 2025)**\n\nCompany V demonstrates a stable and value-accretive financial profile for 2025, supported by strong profitability, robust cash generation, and consistent returns above its cost of capital. The supervised ML classifier assigns a low bankruptcy probability of 3.3%, while the Piotroski F-Score of 6 (\"Moderate\") reflects solid fundamentals, including positive net income, strong operating cash flow, and disciplined leverage management. Notably, the DuPont ROE breakdown reveals a high-quality return (52.9%), driven by a stable operating base and efficient asset utilization, though profit margins have slightly declined year-over-year. Cash conversion metrics are particularly strong, with a cash conversion ratio of 115% and free cash flow (FCF) conversion of 108%, underscoring the company\u2019s ability to translate revenue into liquidity.\n\nCore strengths include exceptional value creation, with a return on invested capital (ROIC) of 49.0% significantly outpacing its weighted average cost of capital (WACC) of 8.3%, yielding an economic spread of 40.7%. This spread, classified as \"Strong Value Creation,\" highlights efficient capital deployment. Operating cash flow of $23.1 billion and FCF of $21.6 billion further reinforce financial resilience, while the Beneish M-Score of -2.64 signals no red flags for earnings manipulation. The company\u2019s moderate leverage (equity multiplier of 2.63) and improving asset turnover (up from 0.38 in 2024 to 0.40 in 2025) suggest balanced growth without overreliance on debt.\n\nHowever, areas for deeper due diligence emerge. The Piotroski F-Score\u2019s \"Moderate\" classification stems from stagnant gross margins and a deteriorating current ratio, despite lower long-term debt. The slight decline in ROE (from 50.4% in 2024) and profit margin (from 55.0% to 50.1%) warrants scrutiny of cost pressures or pricing power erosion. While the ML model and rule-based scores align on stability, the absence of an Altman Z-Score limits stress-testing of solvency under adverse scenarios. Additionally, the 11.4% revenue growth outpaced gross profit expansion, indicating potential margin compression. Further investigation into working capital efficiency, capex sustainability, and competitive positioning is recommended to contextualize these trends."
+      "llm_report_paragraphs": [],
+      "llm_report_markdown": ""
     },
     {
       "id": "goog",
@@ -1663,7 +2442,7 @@
       "ticker": "GOOG",
       "sector": "Communication Services",
       "fiscal_year": "FY2025",
-      "generated_at": "Aug 17, 2026",
+      "generated_at": "Dec 24, 2026",
       "business_overview": "Alphabet Inc. offers various products and platforms in the United States, Europe, the Middle East, Africa, the Asia-Pacific, Canada, and Latin America. It operates through Google Services, Google Cloud, and Other Bets segments. The Google Services segment provides products and services, including ads, Android, Chrome, devices, Gmail, Google Drive, Google Maps, Google Photos, Google Play, Search, and YouTube. It is also involved in the sale of apps and in-app purchases and digital content in Google Play and YouTube; and devices, as well as the provision of YouTube consumer subscription services, such as YouTube TV, YouTube Music and Premium, NFL Sunday Ticket, and Google One. The Google Cloud segment offers consumption-based fees and subscriptions for AI solutions, including AI infrastructure, Vertex AI platform, and Gemini enterprise. It also provides cybersecurity, and data and analytics services; Google Workspace that include cloud-based communication and collaboration tools for enterprises, such as Calendar, Gmail, Docs, Drive, and Meet; and other enterprise services. The Other Bets segment sells transportation and internet services. Alphabet Inc. was incorporated in 1998 and is headquartered in Mountain View, California.",
       "rule_based": {
         "composite_confidence": 75,
@@ -1686,7 +2465,7 @@
           },
           {
             "name": "ROIC vs WACC",
-            "result": "ROIC 36.3% vs WACC 10.9% (Spread +25.4%)",
+            "result": "ROIC 36.3% vs WACC 10.7% (Spread +25.6%)",
             "flag": "good"
           },
           {
@@ -1712,8 +2491,8 @@
         "explanation": "Divergence detected: 20-point gap between rule-based confidence (75%) and trained model confidence (95%). The signals differ primarily due to differing sensitivity to balance sheet ratios. Analyst review is recommended.",
         "next_step": "Perform line-item cash flow and debt covenant audit."
       },
-      "valuation_standing": "ROIC spread (25.36%) and return metrics indicate standing.",
-      "conclusion": "Mistral API key not configured. Generated report unavailable.",
+      "valuation_standing": "ROIC spread (25.60%) and return metrics indicate standing.",
+      "conclusion": "Standing analysis complete.",
       "raw_details": {
         "altman": {},
         "piotroski": {
@@ -1867,23 +2646,21 @@
           "nopat": 132782476042.96526,
           "invested_capital": 365693000000.0,
           "roic": 0.36309821638085843,
-          "beta": 1.237,
+          "beta": 1.197,
           "risk_free_rate": 0.0425,
           "market_risk_premium": 0.055,
-          "cost_of_equity": 0.11053500000000002,
+          "cost_of_equity": 0.10833500000000001,
           "pre_tax_cost_of_debt": 0.02,
           "after_tax_cost_of_debt": 0.016643370732751565,
-          "equity_weight": 0.9889763272932751,
-          "debt_weight": 0.011023672706724857,
-          "wacc": 0.10949996940905672,
-          "economic_spread": 0.2535982469718017,
+          "equity_weight": 0.9869120737610018,
+          "debt_weight": 0.013087926238998219,
+          "wacc": 0.10713494671941669,
+          "economic_spread": 0.25596326966144173,
           "value_creation": "Strong Value Creation"
         }
       },
-      "llm_report_paragraphs": [
-        "Mistral API key not configured. Generated report unavailable."
-      ],
-      "llm_report_markdown": "Mistral API key not configured. Generated report unavailable."
+      "llm_report_paragraphs": [],
+      "llm_report_markdown": ""
     }
   ]
 }

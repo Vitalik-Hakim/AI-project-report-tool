@@ -314,14 +314,14 @@
   <div class="grid grid-cols-2 gap-3 mt-2">
     {% set indices = raw_beneish.indices if raw_beneish.indices is defined else raw_beneish %}
     {% set items = [
-      ('DSRI', 'Days Sales Rec. Index', '&gt; 1.0 indicates risk', indices.DSRI if indices is defined else none),
-      ('GMI', 'Gross Margin Index', '&gt; 1.0 indicates margin decay', indices.GMI if indices is defined else none),
-      ('AQI', 'Asset Quality Index', '&gt; 1.0 indicates asset risk', indices.AQI if indices is defined else none),
-      ('SGI', 'Sales Growth Index', '&gt; 1.0 indicates growth pressure', indices.SGI if indices is defined else none),
-      ('DEPI', 'Depreciation Index', '&gt; 1.0 indicates slower depreciation', indices.DEPI if indices is defined else none),
-      ('SGAI', 'SGA Efficiency Index', '&gt; 1.0 indicates efficiency loss', indices.SGAI if indices is defined else none),
-      ('LVGI', 'Leverage Index', '&gt; 1.0 indicates debt expansion', indices.LVGI if indices is defined else none),
-      ('TATA', 'Accruals to Assets', '&gt; 0.0 indicates accrual earnings', indices.TATA if indices is defined else none)
+      ('DSRI', 'Days Sales Rec. Index', '> 1.0 indicates risk', indices.DSRI if indices is defined else none),
+      ('GMI', 'Gross Margin Index', '> 1.0 indicates margin decay', indices.GMI if indices is defined else none),
+      ('AQI', 'Asset Quality Index', '> 1.0 indicates asset risk', indices.AQI if indices is defined else none),
+      ('SGI', 'Sales Growth Index', '> 1.0 indicates growth pressure', indices.SGI if indices is defined else none),
+      ('DEPI', 'Depreciation Index', '> 1.0 indicates slower depreciation', indices.DEPI if indices is defined else none),
+      ('SGAI', 'SGA Efficiency Index', '> 1.0 indicates efficiency loss', indices.SGAI if indices is defined else none),
+      ('LVGI', 'Leverage Index', '> 1.0 indicates debt expansion', indices.LVGI if indices is defined else none),
+      ('TATA', 'Accruals to Assets', '> 0.0 indicates accrual earnings', indices.TATA if indices is defined else none)
     ] %}
     
     {% for key, name, rule, value in items %}
