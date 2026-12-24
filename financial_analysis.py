@@ -20,6 +20,7 @@ from roic_wacc import calculate_roic_wacc
 
 API_KEY = os.environ.get("MISTRAL_API_KEY")
 client = Mistral(api_key=API_KEY) if (Mistral and API_KEY) else None
+MODEL_NAME = os.environ.get("MISTRAL_MODEL") or "mistral-large-latest"
 
 
 def analyze_company(ticker):
@@ -75,7 +76,7 @@ def generate_llm_report(result):
     Adheres strictly to hallucination and recalculation guardrails.
     """
     if not client:
-        return ["Mistral API key not configured. Generated report unavailable.", None]
+        return ["", None]
 
     SYSTEM_PROMPT = """
     You are a senior financial analysis assistant producing a preliminary standing report for a PE/M&A target screening workflow.
@@ -133,7 +134,7 @@ def generate_llm_report(result):
     """
 
     response = client.chat.complete(
-        model="mistral-large-latest",
+        model=MODEL_NAME,
         messages=[
             {"role": "system", "content": SYSTEM_PROMPT},
             {"role": "user", "content": USER_PROMPT},
@@ -339,7 +340,12 @@ def generate_json_report(ticker):
     analysis = analyze_company(ticker)
     if not analysis:
         return None
-    report_out = generate_llm_report(analysis)
+    try:
+        report_out = generate_llm_report(analysis)
+    except Exception as e:
+        # The scores stand on their own, so a failed summary must not lose the report
+        print(f"Summary unavailable for {ticker}: {e}")
+        report_out = ["", None]
     return map_backend_to_frontend(analysis, report_out[0])
 
 

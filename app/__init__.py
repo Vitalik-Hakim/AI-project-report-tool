@@ -1,22 +1,38 @@
 import json
-import datetime
-import sys
+import os
+import re
+import threading
+import time
+from collections import deque
 from pathlib import Path
 from flask import Flask, render_template, request, abort, redirect, url_for, jsonify
 from dotenv import load_dotenv
+from werkzeug.middleware.proxy_fix import ProxyFix
 
-# Add backend directory to sys.path with fallback resolution
-possible_backend_paths = [
-    Path(__file__).resolve().parent.parent.parent / "intro-to-ai-project",
-    Path(__file__).resolve().parent.parent / "intro-to-ai-project",
-    Path("/Users/vincentchanayire/Downloads/intro-to-ai-project"),
-]
+load_dotenv()
 
-for p in possible_backend_paths:
-    if p.exists() and str(p) not in sys.path:
-        sys.path.append(str(p))
-        load_dotenv(p / ".env")
-        break
+# Limits on live analysis. They are kept in memory, so run a single server process.
+MAX_PER_VISITOR_HOUR = int(os.environ.get("MAX_ANALYSES_PER_VISITOR_HOUR", 5))
+MAX_PER_DAY = int(os.environ.get("MAX_ANALYSES_PER_DAY", 50))
+TICKER_PATTERN = re.compile(r"[A-Z0-9][A-Z0-9.\-]{0,9}")
+
+_analysis_lock = threading.Lock()
+_limit_lock = threading.Lock()
+_recent_runs = deque()  # (timestamp, visitor)
+
+
+def allow_analysis(visitor):
+    """Record a run and return True, or return False if a limit has been reached."""
+    now = time.time()
+    with _limit_lock:
+        while _recent_runs and now - _recent_runs[0][0] > 86400:
+            _recent_runs.popleft()
+        in_last_hour = sum(1 for t, v in _recent_runs if v == visitor and now - t < 3600)
+        if len(_recent_runs) >= MAX_PER_DAY or in_last_hour >= MAX_PER_VISITOR_HOUR:
+            return False
+        _recent_runs.append((now, visitor))
+        return True
+
 
 DATA_PATH = Path(__file__).parent / "testdata" / "reports.json"
 MOCK_DATA_PATH = Path(__file__).parent / "testdata" / "mock_reports.json"
@@ -73,6 +89,16 @@ def save_company(company_data):
 
 def create_app():
     app = Flask(__name__)
+    # The host's proxy passes on the visitor's address
+    app.wsgi_app = ProxyFix(app.wsgi_app, x_for=1, x_proto=1)
+
+    @app.context_processor
+    def summary_settings():
+        enabled = bool(os.environ.get("MISTRAL_API_KEY"))
+        return {
+            "ai_enabled": enabled,
+            "ai_model": os.environ.get("MISTRAL_MODEL") or "mistral-large-latest",
+        }
 
     @app.route("/")
     def portfolio():
@@ -107,23 +133,26 @@ def create_app():
         ticker = ticker.strip().upper()
         if not ticker:
             return jsonify({"status": "error", "message": "Ticker cannot be empty."}), 400
-            
+        if not TICKER_PATTERN.fullmatch(ticker):
+            return jsonify({"status": "error", "message": "That doesn't look like a stock ticker."}), 400
+        if not allow_analysis(request.remote_addr):
+            return jsonify({"status": "error", "message": "The live analysis limit has been reached. Please try again later, or browse the saved reports."}), 429
+
         try:
             from financial_analysis import generate_json_report
             
-            # Run the unified backend report pipeline
-            mapped = generate_json_report(ticker)
-            if not mapped:
-                return jsonify({"status": "error", "message": f"Could not generate report for {ticker}."}), 400
-                
-            # Save mapped report to local db
-            save_company(mapped)
+            # One analysis at a time, to keep memory use down
+            with _analysis_lock:
+                mapped = generate_json_report(ticker)
+                if not mapped:
+                    return jsonify({"status": "error", "message": f"Could not generate report for {ticker}."}), 400
+                save_company(mapped)
             
             return jsonify({"status": "success", "company_id": mapped["id"]})
-        except Exception as e:
+        except Exception:
             import traceback
             traceback.print_exc()
-            return jsonify({"status": "error", "message": str(e)}), 500
+            return jsonify({"status": "error", "message": f"Could not analyze {ticker}. Check the ticker, or try again later."}), 500
 
     @app.route("/methodology")
     def methodology():

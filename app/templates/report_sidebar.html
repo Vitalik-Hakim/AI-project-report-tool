@@ -13,7 +13,7 @@
   {{ layout_switcher(company.id, layout) }}
 </div>
 
-<div class="panel overflow-hidden grid grid-cols-1 md:grid-cols-[220px,1fr]">
+<div class="panel overflow-hidden grid grid-cols-1 md:grid-cols-[220px_1fr]">
   <!-- Left Navigation Sidebar -->
   <aside class="border-b md:border-b-0 md:border-r border-border p-5 bg-panel-2/30">
     <p class="text-ink font-semibold mb-4 text-sm tracking-wider uppercase font-mono">{{ company.ticker }} Report</p>
@@ -21,7 +21,9 @@
       <a href="#overview" class="text-ink-soft hover:text-accent transition-colors">Overview</a>
       <a href="#scores" class="text-ink-soft hover:text-accent transition-colors">Summary Scores</a>
       <a href="#agreement" class="text-ink-soft hover:text-accent transition-colors">Agreement Check</a>
+      {% if company.llm_report_paragraphs or company.risk_factors %}
       <a href="#ai-brief" class="text-ink-soft hover:text-accent transition-colors">AI Analysis</a>
+      {% endif %}
       <a href="#dupont" class="text-ink-soft hover:text-accent transition-colors">DuPont ROE</a>
       <a href="#cash-quality" class="text-ink-soft hover:text-accent transition-colors">Cash Quality</a>
       <a href="#roic-wacc" class="text-ink-soft hover:text-accent transition-colors">ROIC vs. WACC</a>
@@ -66,6 +68,7 @@
     </section>
 
     <!-- Mistral AI Analysis Section -->
+    {% if company.llm_report_paragraphs or company.risk_factors %}
     <section id="ai-brief" class="scroll-mt-6 p-6 relative overflow-hidden">
       <div class="absolute right-0 top-0 w-24 h-24 bg-accent/5 rounded-full blur-xl pointer-events-none"></div>
       <span class="eyebrow text-accent font-semibold">Mistral AI Financial Brief</span>
@@ -92,6 +95,7 @@
         </div>
       {% endif %}
     </section>
+    {% endif %}
 
     <!-- Detailed Calculators Section -->
     {% set raw_details = company.get('raw_details') or {} %}

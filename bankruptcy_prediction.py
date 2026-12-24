@@ -9,17 +9,7 @@ from data_extraction import get_company_data, feature_names
 from pathlib import Path
 _dir = Path(__file__).parent
 MODEL_PATH = _dir / "final_rf_calibrated.pkl"
-if not MODEL_PATH.exists():
-    fallback_model = Path("/Users/vincentchanayire/Downloads/intro-to-ai-project/final_rf_calibrated.pkl")
-    if fallback_model.exists():
-        MODEL_PATH = fallback_model
-
 FEATURE_COLUMNS_PATH = _dir / "feature_columns.pkl"
-if not FEATURE_COLUMNS_PATH.exists():
-    fallback_fc = Path("/Users/vincentchanayire/Downloads/intro-to-ai-project/feature_columns.pkl")
-    if fallback_fc.exists():
-        FEATURE_COLUMNS_PATH = fallback_fc
-
 model = joblib.load(MODEL_PATH) if MODEL_PATH.exists() else None
 feature_columns = joblib.load(FEATURE_COLUMNS_PATH) if FEATURE_COLUMNS_PATH.exists() else []
 
@@ -38,7 +28,8 @@ def predict_bankruptcy(ticker):
 
 
     # Get only the features used by the model
-    X = company_data[feature_columns]
+    # The training data is in millions of dollars; Yahoo Finance reports plain dollars
+    X = company_data[feature_columns] / 1_000_000
 
 
     # Get probability of bankruptcy
